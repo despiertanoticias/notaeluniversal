@@ -1,15 +1,15 @@
 {
-  "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Domingo 29 de noviembre de 2026",
+  "actualizado": "06:35 h",
   "ciudad": "CDMX",
   "temp": 4,
-  "mercados_nota": "Temperatura: 4 °C, mínima pronosticada para el 28 nov en la CDMX (sin lectura actual disponible; se esperan máximas de 10 a 12 °C, lluvias fuertes y posible aguanieve arriba de 2,800 m por la primera tormenta invernal). Dólar/peso, Dow Jones, S&P 500, Nasdaq, Brent, S&P/BMV IPC, Nikkei, Kospi y oro: cierres del viernes 27 nov (mercados cerrados en fin de semana). Bitcoin: 28 nov (Infobae). Euro/peso: 23 nov (sin actualización disponible).",
+  "mercados_nota": "Temperatura: 4 °C, se mantiene el dato anterior (sin lectura actual disponible; el SMN prevé frío extremo, lluvias y posible aguanieve arriba de 2,800 m). Dólar/peso: 19.65 el 29 nov (La Razón, mercado interbancario; variación calculada frente al cierre anterior publicado de 19.62). Dow Jones, S&P 500, Nasdaq, Brent, S&P/BMV IPC, Nikkei, Kospi y oro: cierres del viernes 27 nov (mercados cerrados en fin de semana). Bitcoin: 28 nov. Euro/peso: 23 nov (sin actualización disponible).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.62",
-      "cambio": "-0.42%",
-      "nivel": "baja"
+      "valor": "19.65",
+      "cambio": "+0.15%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
@@ -74,16 +74,16 @@
   ],
   "agenda": [
     {
-      "cuando": "29 nov",
-      "texto": "Elecciones generales en España y seccionales en Ecuador; reunión ministerial de la OPEP+; GP de Qatar de F1 (10:00 h CDMX, Russell en la pole); vuelta de cuartos en la Liga MX (Cruz Azul-León y Chivas-Pachuca)"
+      "cuando": "Hoy",
+      "texto": "Elecciones generales en España, seccionales en Ecuador y cuatro votaciones en Suiza; reunión ministerial de la OPEP+; final de la Copa Davis España-Italia (8:00 h CDMX); GP de Qatar de F1 (10:00 h CDMX); vuelta de cuartos en la Liga MX"
     },
     {
-      "cuando": "1-3 dic",
-      "texto": "Jensen Huang, de Nvidia, comparece ante comités de la Cámara de Representantes y del Senado de EE. UU."
+      "cuando": "30 nov",
+      "texto": "Inicia en La Haya el juicio de la CPI contra Rodrigo Duterte; fallo de apelación en París sobre Nicolas Sarkozy"
     },
     {
-      "cuando": "6 dic",
-      "texto": "GP de Abu Dabi, última fecha de la temporada de Fórmula 1"
+      "cuando": "3-4 dic",
+      "texto": "Cumbre del Mercosur en Uruguay"
     },
     {
       "cuando": "9 dic",
