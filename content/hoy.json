@@ -1,6 +1,6 @@
 {
   "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:40 h",
   "ciudad": "CDMX",
   "temp": 4,
   "mercados_nota": "Temperatura: 4 °C, mínima pronosticada para el 28 nov en la CDMX (sin lectura actual disponible; se esperan máximas de 10 a 12 °C, lluvias fuertes y posible aguanieve arriba de 2,800 m por la primera tormenta invernal). Dólar/peso, Dow Jones, S&P 500, Nasdaq, Brent, S&P/BMV IPC, Nikkei, Kospi y oro: cierres del viernes 27 nov (mercados cerrados en fin de semana). Bitcoin: 28 nov (Infobae). Euro/peso: 23 nov (sin actualización disponible).",
@@ -74,16 +74,16 @@
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Recuento de las elecciones locales y del referéndum nuclear en Taiwán; final de la Copa Libertadores en Montevideo: Palmeiras vs. Estudiantes; clasificación del GP de Qatar de F1; arranca la FIL de Guadalajara (hasta el 6 dic)"
-    },
-    {
       "cuando": "29 nov",
-      "texto": "Elecciones generales en España y seccionales en Ecuador; reunión ministerial de la OPEP+; GP de Qatar de F1; vuelta de cuartos en la Liga MX (Cruz Azul-León y Chivas-Pachuca)"
+      "texto": "Elecciones generales en España y seccionales en Ecuador; reunión ministerial de la OPEP+; GP de Qatar de F1 (10:00 h CDMX, Russell en la pole); vuelta de cuartos en la Liga MX (Cruz Azul-León y Chivas-Pachuca)"
     },
     {
       "cuando": "1-3 dic",
       "texto": "Jensen Huang, de Nvidia, comparece ante comités de la Cámara de Representantes y del Senado de EE. UU."
+    },
+    {
+      "cuando": "6 dic",
+      "texto": "GP de Abu Dabi, última fecha de la temporada de Fórmula 1"
     },
     {
       "cuando": "9 dic",
