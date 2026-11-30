@@ -1,14 +1,14 @@
 {
-  "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "18:35 h",
+  "fecha": "Lunes 30 de noviembre de 2026",
+  "actualizado": "06:50 h",
   "ciudad": "CDMX",
   "temp": 4,
-  "mercados_nota": "Temperatura: 4 °C, se mantiene el dato anterior (sin lectura actual disponible). Dólar/peso: 19.65 (29 nov, La Razón; sin actualización posterior disponible). Dow Jones, S&P 500, Nasdaq, Brent, S&P/BMV IPC, Nikkei, Kospi y oro: cierres del viernes 27 nov (mercados cerrados en fin de semana). Bitcoin: 28 nov. Euro/peso: 23 nov (sin actualización disponible). La OPEP+ acordó el 29 nov mantener su oferta sin cambios.",
+  "mercados_nota": "Temperatura: 4 °C, se mantiene el dato anterior (sin lectura actual disponible). Dólar/peso: apertura del 30 nov (Infobae). Kospi: cierre del 30 nov (EFE). Dow Jones, S&P 500, Nasdaq, Brent, S&P/BMV IPC, Nikkei y oro: cierres del viernes 27 nov (sin dato actualizado disponible al momento de la publicación). Bitcoin: 28 nov. Euro/peso: 23 nov.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.65",
-      "cambio": "+0.15%",
+      "valor": "19.72",
+      "cambio": "+0.33%",
       "nivel": "sube"
     },
     {
@@ -49,8 +49,8 @@
     },
     {
       "nombre": "Kospi",
-      "valor": "4,916",
-      "cambio": "+4.34%",
+      "valor": "5,221",
+      "cambio": "+6.21%",
       "nivel": "sube"
     },
     {
@@ -74,12 +74,16 @@
   ],
   "agenda": [
     {
-      "cuando": "30 nov",
-      "texto": "Inicia en La Haya el juicio de la CPI contra Rodrigo Duterte; fallo de apelación en París sobre Nicolas Sarkozy; arranca en Washington la conferencia GTC de Nvidia"
+      "cuando": "Hoy",
+      "texto": "Fallo de apelación en París sobre Nicolas Sarkozy (07:00 h CDMX); el Parlamento sueco vota si Ulf Kristersson sigue como primer ministro; arranca en Washington la conferencia GTC de Nvidia"
+    },
+    {
+      "cuando": "30 nov-4 dic",
+      "texto": "Primera conferencia de examen del Tratado sobre la Prohibición de las Armas Nucleares en la ONU"
     },
     {
       "cuando": "1 y 3 dic",
-      "texto": "Jensen Huang comparece ante comités de la Cámara de Representantes y del Senado de EE.UU. por el presunto desvío de chips a China"
+      "texto": "Jensen Huang comparece ante comités de la Cámara de Representantes y del Senado de EE.UU."
     },
     {
       "cuando": "3-4 dic",
@@ -92,10 +96,6 @@
     {
       "cuando": "9 dic",
       "texto": "Decisión de política monetaria de la Reserva Federal de EE.UU."
-    },
-    {
-      "cuando": "23 dic",
-      "texto": "Sesión constitutiva de las nuevas Cortes en España"
     }
   ]
 }
