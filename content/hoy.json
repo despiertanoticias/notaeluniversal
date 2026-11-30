@@ -1,9 +1,9 @@
 {
   "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "06:35 h",
+  "actualizado": "18:35 h",
   "ciudad": "CDMX",
   "temp": 4,
-  "mercados_nota": "Temperatura: 4 °C, se mantiene el dato anterior (sin lectura actual disponible; el SMN prevé frío extremo, lluvias y posible aguanieve arriba de 2,800 m). Dólar/peso: 19.65 el 29 nov (La Razón, mercado interbancario; variación calculada frente al cierre anterior publicado de 19.62). Dow Jones, S&P 500, Nasdaq, Brent, S&P/BMV IPC, Nikkei, Kospi y oro: cierres del viernes 27 nov (mercados cerrados en fin de semana). Bitcoin: 28 nov. Euro/peso: 23 nov (sin actualización disponible).",
+  "mercados_nota": "Temperatura: 4 °C, se mantiene el dato anterior (sin lectura actual disponible). Dólar/peso: 19.65 (29 nov, La Razón; sin actualización posterior disponible). Dow Jones, S&P 500, Nasdaq, Brent, S&P/BMV IPC, Nikkei, Kospi y oro: cierres del viernes 27 nov (mercados cerrados en fin de semana). Bitcoin: 28 nov. Euro/peso: 23 nov (sin actualización disponible). La OPEP+ acordó el 29 nov mantener su oferta sin cambios.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -74,24 +74,28 @@
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Elecciones generales en España, seccionales en Ecuador y cuatro votaciones en Suiza; reunión ministerial de la OPEP+; final de la Copa Davis España-Italia (8:00 h CDMX); GP de Qatar de F1 (10:00 h CDMX); vuelta de cuartos en la Liga MX"
+      "cuando": "30 nov",
+      "texto": "Inicia en La Haya el juicio de la CPI contra Rodrigo Duterte; fallo de apelación en París sobre Nicolas Sarkozy; arranca en Washington la conferencia GTC de Nvidia"
     },
     {
-      "cuando": "30 nov",
-      "texto": "Inicia en La Haya el juicio de la CPI contra Rodrigo Duterte; fallo de apelación en París sobre Nicolas Sarkozy"
+      "cuando": "1 y 3 dic",
+      "texto": "Jensen Huang comparece ante comités de la Cámara de Representantes y del Senado de EE.UU. por el presunto desvío de chips a China"
     },
     {
       "cuando": "3-4 dic",
       "texto": "Cumbre del Mercosur en Uruguay"
     },
     {
+      "cuando": "6 dic",
+      "texto": "GP de Abu Dabi, última carrera de la temporada de Fórmula 1"
+    },
+    {
       "cuando": "9 dic",
       "texto": "Decisión de política monetaria de la Reserva Federal de EE.UU."
     },
     {
-      "cuando": "14-15 dic",
-      "texto": "Cumbre del G20 en Miami; la UE retoma la negociación de su presupuesto el 17 y 18 de diciembre"
+      "cuando": "23 dic",
+      "texto": "Sesión constitutiva de las nuevas Cortes en España"
     }
   ]
 }
