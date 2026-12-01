@@ -1,0 +1,26 @@
+{
+  "titulo": "Sismo de magnitud 6.8 con epicentro en Arriaga, Chiapas, se percibe en la CDMX; no reportan víctimas",
+  "seccion": "mexico",
+  "fecha": "2026-11-30T18:54",
+  "resumen": "Un sismo de magnitud 6.8 sacudió Chiapas a las 07:36 horas de este lunes, con epicentro cerca de Arriaga y una profundidad de unos 123 kilómetros, según datos del Servicio Sismológico Nacional; se percibió en la Ciudad de México. La presidenta Claudia Sheinbaum dijo en su conferencia que, tras hablar con el gobernador Eduardo Ramírez, hasta el momento no había daños, y Protección Civil descartó tsunami. Pemex detuvo de forma preventiva todas las plantas de la refinería de Salina Cruz, Oaxaca, sin reportar lesionados ni daños.",
+  "cuerpo": "",
+  "imagen_tema": "",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Financiero",
+      "enlace": "https://www.elfinanciero.com.mx/estados/2026/11/30/pemex-para-labores-en-refineria-de-salina-cruz-oaxaca-por-sismo-magnitud-68-en-chiapas/"
+    },
+    {
+      "medio": "Ámbito",
+      "enlace": "https://ambito.com/mexico/informacion-general/temblor-mexico-magnitud-y-epicentro-todos-los-sismos-hoy-lunes-30-noviembre-2026-n6350672"
+    },
+    {
+      "medio": "KSDY 50",
+      "enlace": "https://ksdy50.com/resumen-de-noticias-nacionales-e-internacionales-noviembre-30-2026/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción La Nota Universal"
+}

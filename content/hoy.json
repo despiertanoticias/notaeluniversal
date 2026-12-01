@@ -1,39 +1,39 @@
 {
   "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:55 h",
   "ciudad": "CDMX",
   "temp": 4,
-  "mercados_nota": "Temperatura: 4 °C, se mantiene el dato anterior (sin lectura actual disponible). Dólar/peso: apertura del 30 nov (Infobae). Kospi: cierre del 30 nov (EFE). Dow Jones, S&P 500, Nasdaq, Brent, S&P/BMV IPC, Nikkei y oro: cierres del viernes 27 nov (sin dato actualizado disponible al momento de la publicación). Bitcoin: 28 nov. Euro/peso: 23 nov.",
+  "mercados_nota": "Temperatura: 4 °C, se mantiene el dato anterior (sin lectura actual disponible). Dólar/peso y euro/peso: cierre del 30 nov según Banxico (Heraldo Binario). Dow Jones, S&P 500 y Nasdaq: variaciones del cierre del 30 nov; niveles estimados a partir del cierre previo y la variación reportada. Brent (contrato enero) y oro (spot Kitco): 30 nov. Bitcoin: cierre diario del 30 nov en Binance. S&P/BMV IPC y Nikkei: 27 nov. Kospi: 30 nov.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.72",
-      "cambio": "+0.33%",
-      "nivel": "sube"
+      "valor": "19.67",
+      "cambio": "-0.00%",
+      "nivel": "igual"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "50,775",
-      "cambio": "+1.18%",
+      "valor": "50,826",
+      "cambio": "+0.10%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,297",
-      "cambio": "+1.60%",
+      "valor": "7,341",
+      "cambio": "+0.60%",
       "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,130",
-      "cambio": "+2.31%",
+      "valor": "24,468",
+      "cambio": "+1.40%",
       "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "95.44 USD",
-      "cambio": "-1.20%",
-      "nivel": "baja"
+      "valor": "95.66 USD",
+      "cambio": "+0.23%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -55,43 +55,47 @@
     },
     {
       "nombre": "Euro / peso",
-      "valor": "20.90",
-      "cambio": "-0.36%",
-      "nivel": "baja"
-    },
-    {
-      "nombre": "Oro",
-      "valor": "3,670 USD",
-      "cambio": "+2.50%",
+      "valor": "21.52",
+      "cambio": "+0.04%",
       "nivel": "sube"
     },
     {
+      "nombre": "Oro",
+      "valor": "3,626 USD",
+      "cambio": "-0.74%",
+      "nivel": "baja"
+    },
+    {
       "nombre": "Bitcoin",
-      "valor": "59,600 USD",
-      "cambio": "-0.44%",
+      "valor": "59,269 USD",
+      "cambio": "-0.56%",
       "nivel": "baja"
     }
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Fallo de apelación en París sobre Nicolas Sarkozy (07:00 h CDMX); el Parlamento sueco vota si Ulf Kristersson sigue como primer ministro; arranca en Washington la conferencia GTC de Nvidia"
+      "cuando": "1 y 3 dic",
+      "texto": "Jensen Huang, director de Nvidia, comparece ante comités de la Cámara de Representantes y del Senado de EE.UU."
     },
     {
       "cuando": "30 nov-4 dic",
       "texto": "Primera conferencia de examen del Tratado sobre la Prohibición de las Armas Nucleares en la ONU"
     },
     {
-      "cuando": "1 y 3 dic",
-      "texto": "Jensen Huang comparece ante comités de la Cámara de Representantes y del Senado de EE.UU."
+      "cuando": "2 dic",
+      "texto": "Reunión de ministros de Exteriores de la OTAN en Bruselas"
     },
     {
       "cuando": "3-4 dic",
       "texto": "Cumbre del Mercosur en Uruguay"
     },
     {
+      "cuando": "5 dic",
+      "texto": "Elección presidencial en Gambia"
+    },
+    {
       "cuando": "6 dic",
-      "texto": "GP de Abu Dabi, última carrera de la temporada de Fórmula 1"
+      "texto": "Vence el plazo de Gadi Eisenkot para formar gobierno en Israel; GP de Abu Dabi, última carrera de la F1"
     },
     {
       "cuando": "9 dic",
