@@ -1,38 +1,38 @@
 {
-  "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Martes 1 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "ciudad": "CDMX",
-  "temp": 4,
-  "mercados_nota": "Temperatura: 4 °C, se mantiene el dato anterior (sin lectura actual disponible). Dólar/peso y euro/peso: cierre del 30 nov según Banxico (Heraldo Binario). Dow Jones, S&P 500 y Nasdaq: variaciones del cierre del 30 nov; niveles estimados a partir del cierre previo y la variación reportada. Brent (contrato enero) y oro (spot Kitco): 30 nov. Bitcoin: cierre diario del 30 nov en Binance. S&P/BMV IPC y Nikkei: 27 nov. Kospi: 30 nov.",
+  "temp": 9,
+  "mercados_nota": "Temperatura: promedio SIMAT de 9 °C a las 05:00 del 1 dic (vía Maya Comunicación). Dólar/peso: apertura del 1 dic (Infobae). Dow Jones, S&P 500 y Nasdaq: cierres del 30 nov (NordFX). Brent, Nikkei 225, Kospi, oro y bitcoin: 1 dic (NordFX); variación de oro y bitcoin calculada frente al dato anterior. Euro/peso y S&P/BMV IPC: se mantienen los datos anteriores.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.67",
-      "cambio": "-0.00%",
-      "nivel": "igual"
+      "valor": "19.59",
+      "cambio": "-0.51%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "50,826",
+      "valor": "50,824",
       "cambio": "+0.10%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,341",
-      "cambio": "+0.60%",
+      "valor": "7,345",
+      "cambio": "+0.65%",
       "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,468",
-      "cambio": "+1.40%",
+      "valor": "24,479",
+      "cambio": "+1.45%",
       "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "95.66 USD",
-      "cambio": "+0.23%",
+      "valor": "92.36 USD",
+      "cambio": "+2.10%",
       "nivel": "sube"
     },
     {
@@ -43,14 +43,14 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "58,711",
-      "cambio": "+2.11%",
+      "valor": "60,362",
+      "cambio": "+0.48%",
       "nivel": "sube"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,221",
-      "cambio": "+6.21%",
+      "valor": "5,277",
+      "cambio": "+1.07%",
       "nivel": "sube"
     },
     {
@@ -61,25 +61,25 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,626 USD",
-      "cambio": "-0.74%",
-      "nivel": "baja"
+      "valor": "3,632 USD",
+      "cambio": "+0.17%",
+      "nivel": "sube"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "59,269 USD",
-      "cambio": "-0.56%",
-      "nivel": "baja"
+      "valor": "60,400 USD",
+      "cambio": "+1.91%",
+      "nivel": "sube"
     }
   ],
   "agenda": [
     {
-      "cuando": "1 y 3 dic",
-      "texto": "Jensen Huang, director de Nvidia, comparece ante comités de la Cámara de Representantes y del Senado de EE.UU."
+      "cuando": "Hoy y 3 dic",
+      "texto": "Jensen Huang, director de Nvidia, comparece ante el Congreso de EE.UU."
     },
     {
-      "cuando": "30 nov-4 dic",
-      "texto": "Primera conferencia de examen del Tratado sobre la Prohibición de las Armas Nucleares en la ONU"
+      "cuando": "Hasta 4 dic",
+      "texto": "XXII Conferencia Internacional Anticorrupción en Punta Cana, República Dominicana"
     },
     {
       "cuando": "2 dic",
@@ -87,19 +87,11 @@
     },
     {
       "cuando": "3-4 dic",
-      "texto": "Cumbre del Mercosur en Uruguay"
-    },
-    {
-      "cuando": "5 dic",
-      "texto": "Elección presidencial en Gambia"
+      "texto": "Cumbre del Mercosur en Montevideo, Uruguay"
     },
     {
       "cuando": "6 dic",
       "texto": "Vence el plazo de Gadi Eisenkot para formar gobierno en Israel; GP de Abu Dabi, última carrera de la F1"
-    },
-    {
-      "cuando": "9 dic",
-      "texto": "Decisión de política monetaria de la Reserva Federal de EE.UU."
     }
   ]
 }
