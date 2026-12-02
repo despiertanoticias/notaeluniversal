@@ -1,14 +1,14 @@
 {
-  "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Miércoles 2 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: se mantiene el dato de las 05:00 del 1 dic (SIMAT, vía Maya Comunicación); no se encontró una medición vespertina. Dólar/peso: cierre del 1 dic (Infobae, con datos de Dow Jones). Dow Jones, S&P 500 y Nasdaq: cierres del 1 dic (EFE vía ABC Color). Brent: cierre del 1 dic (El Folio). Oro y bitcoin: cierre del 1 dic (fmluzu). S&P/BMV IPC, Nikkei 225, Kospi y euro/peso: se mantienen los datos anteriores.",
+  "mercados_nota": "Temperatura: 05:00 del 2 dic (SIMAT, vía Maya Comunicación). Dólar/peso: apertura del 2 dic (Infobae, con datos de Dow Jones). Dow Jones, S&P 500 y Nasdaq: cierres del 1 dic (EFE vía ABC Color). Brent: apertura del 2 dic (The Officer). Nikkei 225 y Kospi: cierres del 2 dic (Binance Square / Seoul Economic Daily). S&P/BMV IPC, euro/peso, oro y bitcoin: se mantienen los datos del 1 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.65",
-      "cambio": "-0.23%",
+      "valor": "19.60",
+      "cambio": "-0.33%",
       "nivel": "baja"
     },
     {
@@ -31,9 +31,9 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "94.79 USD",
-      "cambio": "+4.81%",
-      "nivel": "sube"
+      "valor": "92.80 USD",
+      "cambio": "-1.91%",
+      "nivel": "baja"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -43,14 +43,14 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "60,362",
-      "cambio": "+0.48%",
+      "valor": "60,633",
+      "cambio": "+0.46%",
       "nivel": "sube"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,277",
-      "cambio": "+1.07%",
+      "valor": "5,349",
+      "cambio": "+1.22%",
       "nivel": "sube"
     },
     {
@@ -74,8 +74,8 @@
   ],
   "agenda": [
     {
-      "cuando": "2 dic",
-      "texto": "Reunión de ministros de Exteriores de la OTAN en Bruselas"
+      "cuando": "Hoy",
+      "texto": "Reunión de cancilleres de la OTAN en Bruselas; la Corte Suprema de EE.UU. escucha el caso de los fusiles AR-15"
     },
     {
       "cuando": "3 dic",
