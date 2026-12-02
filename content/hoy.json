@@ -1,38 +1,38 @@
 {
   "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:40 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: promedio SIMAT de 9 °C a las 05:00 del 1 dic (vía Maya Comunicación). Dólar/peso: apertura del 1 dic (Infobae). Dow Jones, S&P 500 y Nasdaq: cierres del 30 nov (NordFX). Brent, Nikkei 225, Kospi, oro y bitcoin: 1 dic (NordFX); variación de oro y bitcoin calculada frente al dato anterior. Euro/peso y S&P/BMV IPC: se mantienen los datos anteriores.",
+  "mercados_nota": "Temperatura: se mantiene el dato de las 05:00 del 1 dic (SIMAT, vía Maya Comunicación); no se encontró una medición vespertina. Dólar/peso: cierre del 1 dic (Infobae, con datos de Dow Jones). Dow Jones, S&P 500 y Nasdaq: cierres del 1 dic (EFE vía ABC Color). Brent: cierre del 1 dic (El Folio). Oro y bitcoin: cierre del 1 dic (fmluzu). S&P/BMV IPC, Nikkei 225, Kospi y euro/peso: se mantienen los datos anteriores.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.59",
-      "cambio": "-0.51%",
+      "valor": "19.65",
+      "cambio": "-0.23%",
       "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "50,824",
-      "cambio": "+0.10%",
+      "valor": "50,935",
+      "cambio": "+0.22%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,345",
-      "cambio": "+0.65%",
+      "valor": "7,404",
+      "cambio": "+0.81%",
       "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,479",
-      "cambio": "+1.45%",
+      "valor": "24,800",
+      "cambio": "+1.31%",
       "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "92.36 USD",
-      "cambio": "+2.10%",
+      "valor": "94.79 USD",
+      "cambio": "+4.81%",
       "nivel": "sube"
     },
     {
@@ -61,33 +61,33 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,632 USD",
-      "cambio": "+0.17%",
-      "nivel": "sube"
+      "valor": "3,614 USD",
+      "cambio": "-0.31%",
+      "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "60,400 USD",
-      "cambio": "+1.91%",
+      "valor": "60,464 USD",
+      "cambio": "+1.55%",
       "nivel": "sube"
     }
   ],
   "agenda": [
     {
-      "cuando": "Hoy y 3 dic",
-      "texto": "Jensen Huang, director de Nvidia, comparece ante el Congreso de EE.UU."
-    },
-    {
-      "cuando": "Hasta 4 dic",
-      "texto": "XXII Conferencia Internacional Anticorrupción en Punta Cana, República Dominicana"
-    },
-    {
       "cuando": "2 dic",
       "texto": "Reunión de ministros de Exteriores de la OTAN en Bruselas"
     },
     {
+      "cuando": "3 dic",
+      "texto": "Jensen Huang, de Nvidia, comparece ante el Comité Bancario del Senado de EE.UU."
+    },
+    {
       "cuando": "3-4 dic",
-      "texto": "Cumbre del Mercosur en Montevideo, Uruguay"
+      "texto": "Cumbre del Mercosur en Montevideo, Uruguay; debate sobre seguridad marítima en el Consejo de Seguridad de la ONU"
+    },
+    {
+      "cuando": "Hasta 4 dic",
+      "texto": "XXII Conferencia Internacional Anticorrupción en Punta Cana, República Dominicana"
     },
     {
       "cuando": "6 dic",
