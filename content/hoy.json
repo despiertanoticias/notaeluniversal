@@ -1,44 +1,44 @@
 {
   "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:45 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: 05:00 del 2 dic (SIMAT, vía Maya Comunicación). Dólar/peso: apertura del 2 dic (Infobae, con datos de Dow Jones). Dow Jones, S&P 500 y Nasdaq: cierres del 1 dic (EFE vía ABC Color). Brent: apertura del 2 dic (The Officer). Nikkei 225 y Kospi: cierres del 2 dic (Binance Square / Seoul Economic Daily). S&P/BMV IPC, euro/peso, oro y bitcoin: se mantienen los datos del 1 dic.",
+  "mercados_nota": "Temperatura: se mantiene el dato de las 05:00 del 2 dic (SIMAT, vía Maya Comunicación). Dólar/peso: cierre del 2 dic (Infobae, con datos de Dow Jones). Dow Jones, S&P 500 y Nasdaq: cierres del 2 dic (N環球). Brent, oro y bitcoin: 2 dic (FM Luzu). S&P/BMV IPC: cierre del 2 dic (EFE vía ABC Color). Nikkei 225 y Kospi: cierres del 2 dic. Euro/peso: se mantiene el dato del 1 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.60",
-      "cambio": "-0.33%",
+      "valor": "19.52",
+      "cambio": "-0.72%",
       "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "50,935",
-      "cambio": "+0.22%",
+      "valor": "51,257",
+      "cambio": "+0.63%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,404",
-      "cambio": "+0.81%",
-      "nivel": "sube"
-    },
-    {
-      "nombre": "Nasdaq",
-      "valor": "24,800",
-      "cambio": "+1.31%",
-      "nivel": "sube"
-    },
-    {
-      "nombre": "Petróleo Brent",
-      "valor": "92.80 USD",
-      "cambio": "-1.91%",
+      "valor": "7,401",
+      "cambio": "-0.04%",
       "nivel": "baja"
     },
     {
+      "nombre": "Nasdaq",
+      "valor": "24,689",
+      "cambio": "-0.45%",
+      "nivel": "baja"
+    },
+    {
+      "nombre": "Petróleo Brent",
+      "valor": "95.72 USD",
+      "cambio": "+1.00%",
+      "nivel": "sube"
+    },
+    {
       "nombre": "S&P/BMV IPC",
-      "valor": "71,658",
-      "cambio": "+1.85%",
+      "valor": "72,078",
+      "cambio": "+0.55%",
       "nivel": "sube"
     },
     {
@@ -61,21 +61,21 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,614 USD",
-      "cambio": "-0.31%",
-      "nivel": "baja"
+      "valor": "3,662 USD",
+      "cambio": "+1.53%",
+      "nivel": "sube"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "60,464 USD",
-      "cambio": "+1.55%",
-      "nivel": "sube"
+      "valor": "59,480 USD",
+      "cambio": "-0.24%",
+      "nivel": "baja"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Reunión de cancilleres de la OTAN en Bruselas; la Corte Suprema de EE.UU. escucha el caso de los fusiles AR-15"
+      "texto": "Semifinal de ida del Apertura 2026: Toluca vs. Cruz Azul; final de la Copa Argentina entre Boca y Platense en Santiago del Estero"
     },
     {
       "cuando": "3 dic",
