@@ -1,0 +1,18 @@
+{
+  "titulo": "La NSA pide adoptar ya la criptografía poscuántica tras avances matemáticos de la IA",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-03T06:39",
+  "resumen": "La Agencia de Seguridad Nacional de EE.UU. publicó un aviso que urge a migrar 'inmediatamente' a algoritmos poscuánticos. En un comunicado conjunto con CISA y la Oficina del Director Nacional Cibernético, señaló que modelos de IA de frontera resolvieron problemas matemáticos antes sin solución que afectan a algunos sistemas de cifrado, aunque evaluó que no hay una amenaza inmediata y generalizada. Anthropic informó que modelos suyos no publicados ayudaron a diseñar un ataque teórico sin consecuencias prácticas.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

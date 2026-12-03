@@ -1,15 +1,15 @@
 {
-  "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Jueves 3 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "ciudad": "CDMX",
-  "temp": 9,
-  "mercados_nota": "Temperatura: se mantiene el dato de las 05:00 del 2 dic (SIMAT, vía Maya Comunicación). Dólar/peso: cierre del 2 dic (Infobae, con datos de Dow Jones). Dow Jones, S&P 500 y Nasdaq: cierres del 2 dic (N環球). Brent, oro y bitcoin: 2 dic (FM Luzu). S&P/BMV IPC: cierre del 2 dic (EFE vía ABC Color). Nikkei 225 y Kospi: cierres del 2 dic. Euro/peso: se mantiene el dato del 1 dic.",
+  "temp": 8,
+  "mercados_nota": "Temperatura: pronóstico de mínima para la mañana del 3 dic (7 a 9 °C, UnoTV). Dólar/peso: apertura del 3 dic (Infobae, con datos de Dow Jones). Dow Jones, S&P 500, Nasdaq e IPC: cierres del 2 dic. Nikkei 225 y Kospi: cierres del 3 dic (TradingKey). Brent, oro, bitcoin y euro/peso: se mantienen los datos anteriores por cifras contradictorias o no confirmadas.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.52",
-      "cambio": "-0.72%",
-      "nivel": "baja"
+      "valor": "19.64",
+      "cambio": "+0.54%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
@@ -43,14 +43,14 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "60,633",
-      "cambio": "+0.46%",
+      "valor": "61,610",
+      "cambio": "+1.61%",
       "nivel": "sube"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,349",
-      "cambio": "+1.22%",
+      "valor": "5,518",
+      "cambio": "+3.17%",
       "nivel": "sube"
     },
     {
@@ -75,23 +75,23 @@
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Semifinal de ida del Apertura 2026: Toluca vs. Cruz Azul; final de la Copa Argentina entre Boca y Platense en Santiago del Estero"
+      "texto": "Jensen Huang, de Nvidia, comparece ante el Senado de EE.UU.; cumbre de la Organización de Cooperación Económica en Teherán; reunión ministerial de la OSCE"
     },
     {
-      "cuando": "3 dic",
-      "texto": "Jensen Huang, de Nvidia, comparece ante el Comité Bancario del Senado de EE.UU."
+      "cuando": "4 dic",
+      "texto": "Cumbre de jefes de Estado del Mercosur en Montevideo, Uruguay"
     },
     {
-      "cuando": "3-4 dic",
-      "texto": "Cumbre del Mercosur en Montevideo, Uruguay; debate sobre seguridad marítima en el Consejo de Seguridad de la ONU"
-    },
-    {
-      "cuando": "Hasta 4 dic",
-      "texto": "XXII Conferencia Internacional Anticorrupción en Punta Cana, República Dominicana"
+      "cuando": "5 dic",
+      "texto": "Vuelta de la semifinal Cruz Azul vs. Toluca (21:00 h); Edmundo González acompaña a María Corina Machado en Venezuela"
     },
     {
       "cuando": "6 dic",
       "texto": "Vence el plazo de Gadi Eisenkot para formar gobierno en Israel; GP de Abu Dabi, última carrera de la F1"
+    },
+    {
+      "cuando": "11 dic",
+      "texto": "Vence el plazo para aprobar el financiamiento del gobierno de EE.UU. en el Congreso"
     }
   ]
 }
