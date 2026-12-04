@@ -1,0 +1,18 @@
+{
+  "titulo": "Wall Street cierra mixto: el Dow corta siete alzas seguidas y repuntan las firmas de ciberseguridad",
+  "seccion": "economia",
+  "fecha": "2026-12-03T18:30",
+  "resumen": "El Dow Jones bajó 0.2%, a 51,156 puntos; el S&P 500 subió 0.06%, a 7,405, y el Nasdaq ganó 0.34%, a 24,773. CrowdStrike (+13.5%) y Cloudflare (+13%) subieron tras las alertas sobre la seguridad del cifrado ante la IA, mientras Salesforce cayó 4.9% por pronósticos decepcionantes y Meta, Microsoft y Amazon retrocedieron.",
+  "cuerpo": "",
+  "imagen_tema": "wallstreet",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "EFE vía ABC Color",
+      "enlace": "https://www.abc.com.py/internacionales/2026/12/03/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
