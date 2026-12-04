@@ -1,0 +1,18 @@
+{
+  "titulo": "Hackean una base de datos de Woolworths con información de 14 millones de clientes",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-04T06:16",
+  "resumen": "La cadena australiana de supermercados Woolworths informó que delincuentes accedieron a una base de datos con nombres, fechas de nacimiento, domicilios, correos y teléfonos de unos 14 millones de clientes; no se vieron afectados datos de pago ni contraseñas. Su directora, Amanda Bardwell, pidió disculpas. Podría ser la mayor filtración de la historia de Australia.",
+  "cuerpo": "",
+  "imagen_tema": "",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "ABC News Australia",
+      "enlace": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

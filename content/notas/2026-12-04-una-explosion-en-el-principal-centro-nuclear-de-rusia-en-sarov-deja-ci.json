@@ -1,0 +1,22 @@
+{
+  "titulo": "Una explosión en el principal centro nuclear de Rusia, en Sarov, deja cinco muertos",
+  "seccion": "mundo",
+  "fecha": "2026-12-04T06:30",
+  "resumen": "Cinco personas murieron por la detonación accidental de una carga de pólvora en un taller experimental de munición convencional del Instituto de Física Experimental (VNIIEF), en Sarov, unos 350 km al este de Moscú. El centro y Rosatom aseguraron que no hubo fuga de radiación ni riesgo para la población; el Kremlin, a través de Dmitri Peskov, ofreció ayuda a las familias.",
+  "cuerpo": "",
+  "imagen_tema": "",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "AP vía CP24",
+      "enlace": "https://www.cp24.com/news/world/2026/12/04/blast-inside-russias-main-nuclear-research-centre-kills-5-with-officials-saying-no-radiation-leak/"
+    },
+    {
+      "medio": "EFE vía Unitel",
+      "enlace": "https://unitel.bo/noticias/agencias/el-accidente-en-un-centro-nuclear-ruso-se-debio-a-explosion-de-polvora-segun-autoridades-BE25301505"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción La Nota Universal"
+}

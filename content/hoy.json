@@ -1,14 +1,14 @@
 {
-  "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Viernes 4 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "ciudad": "CDMX",
   "temp": 8,
-  "mercados_nota": "Temperatura: se mantiene el dato de la mañana (sin lectura confirmada del SMN). Dólar/peso: cierre del 3 dic (Infobae, con datos de Dow Jones). Dow Jones, S&P 500, Nasdaq e IPC: cierres del 3 dic (EFE, TV Azteca). Brent: cierre del 3 dic en Londres (EFE). Bitcoin y oro: niveles del 3 dic (EFE, El Financiero CR). Nikkei 225, Kospi y euro/peso: datos anteriores.",
+  "mercados_nota": "Temperatura: pronóstico del SMN para la mañana (mínima de 7 a 9 °C; sin lectura en tiempo real confirmada). Dólar/peso: apertura del 4 dic (Infobae, con datos de Dow Jones). Nikkei 225 y Kospi: cierres del 4 dic. Bitcoin: nivel del 4 dic (iProfesional). Dow Jones, S&P 500, Nasdaq e IPC: cierres del 3 dic (EFE, TV Azteca). Brent: cierre del 3 dic en Londres (EFE). Oro y euro/peso: datos anteriores.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.70",
-      "cambio": "+0.88%",
+      "valor": "19.85",
+      "cambio": "+0.87%",
       "nivel": "sube"
     },
     {
@@ -43,15 +43,15 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "61,610",
-      "cambio": "+1.61%",
-      "nivel": "sube"
+      "valor": "59,945",
+      "cambio": "-2.70%",
+      "nivel": "baja"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,518",
-      "cambio": "+3.17%",
-      "nivel": "sube"
+      "valor": "5,242",
+      "cambio": "-5.01%",
+      "nivel": "baja"
     },
     {
       "nombre": "Euro / peso",
@@ -67,31 +67,31 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "<52,000 USD",
-      "cambio": "-13%",
-      "nivel": "baja"
+      "valor": "51,446 USD",
+      "cambio": "+2.79%",
+      "nivel": "sube"
     }
   ],
   "agenda": [
     {
-      "cuando": "21:00",
-      "texto": "Monterrey vs. Chivas, ida de la semifinal del Apertura 2026"
-    },
-    {
-      "cuando": "4 dic",
-      "texto": "Cumbre de jefes de Estado del Mercosur en Montevideo; Hezbolá convoca un 'viernes de la ira' en Líbano; Trump habla en el Foro de Defensa Reagan"
+      "cuando": "Hoy",
+      "texto": "Cumbre del Mercosur en Montevideo: Argentina asume la presidencia pro tempore; Trump habla en el Foro de Defensa Reagan"
     },
     {
       "cuando": "5 dic",
-      "texto": "Vuelta de la semifinal Cruz Azul vs. Toluca (21:00 h)"
+      "texto": "Vuelta de la semifinal Cruz Azul vs. Toluca (21:00 h); EE.UU. prevé fusilar al autor de la masacre de Fort Hood"
     },
     {
       "cuando": "6 dic",
-      "texto": "Vence el plazo de Gadi Eisenkot para formar gobierno en Israel; GP de Abu Dabi, última carrera de la F1"
+      "texto": "Vuelta de la semifinal Chivas vs. Monterrey en el estadio Akron; GP de Abu Dabi, última carrera de la F1"
     },
     {
       "cuando": "7 dic",
       "texto": "Argentina vs. España, cuartos de final del Mundial Sub-17 en Catar"
+    },
+    {
+      "cuando": "14-15 dic",
+      "texto": "Cumbre del G20 en Miami, con asistencia confirmada de Claudia Sheinbaum"
     }
   ]
 }
