@@ -1,9 +1,9 @@
 {
-  "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "19:40 h",
+  "fecha": "Sábado 5 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "ciudad": "CDMX",
   "temp": 8,
-  "mercados_nota": "Temperatura: pronóstico del SMN para la mañana (sin lectura en tiempo real confirmada; se conserva el dato anterior). Dólar/peso y euro/peso: cierre del 4 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500, Nasdaq, IPC y Brent: cierres del 4 dic (TV Azteca, EFE). Oro: cierre Comex del 4 dic (Mining México). Nikkei 225 y Kospi: cierres del 4 dic. Bitcoin: nivel del 4 dic (iProfesional).",
+  "mercados_nota": "Temperatura: se conserva el dato anterior (SMN prevé mínimas de 4 a 9 °C en la CDMX este sábado; sin lectura en tiempo real confirmada). Dólar/peso y euro/peso: cierre del 4 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500, Nasdaq, IPC y Brent: cierres del viernes 4 dic (TV Azteca, EFE); mercados cerrados el fin de semana. Oro: cierre Comex del 4 dic (Mining México). Nikkei 225 y Kospi: cierres del 4 dic. Bitcoin: nivel del 5 dic (DiarioBitcoin).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -67,19 +67,23 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "51,446 USD",
-      "cambio": "+2.79%",
-      "nivel": "sube"
+      "valor": "44,402 USD",
+      "cambio": "-14.02%",
+      "nivel": "baja"
     }
   ],
   "agenda": [
     {
-      "cuando": "5 dic",
-      "texto": "Elección presidencial en Gambia; vuelta de la semifinal Cruz Azul vs. Toluca (21:00 h); EE.UU. prevé fusilar al autor de la masacre de Fort Hood"
+      "cuando": "Hoy",
+      "texto": "Elección presidencial en Gambia; Foro de Doha; vuelta de la semifinal Cruz Azul vs. Toluca (21:00 h); fusilamiento programado de Nidal Hasan"
     },
     {
       "cuando": "6 dic",
-      "texto": "Vuelta de la semifinal Chivas vs. Monterrey en el estadio Akron; GP de Abu Dabi, última carrera de la F1"
+      "texto": "Nasdaq estrena su sesión nocturna de 23 horas; GP de Abu Dabi, última carrera de la F1; Chivas vs. Monterrey en el estadio Akron"
+    },
+    {
+      "cuando": "6-10 dic",
+      "texto": "Semana de los Nobel en Estocolmo, con la entrega de premios"
     },
     {
       "cuando": "9 dic",
@@ -88,10 +92,6 @@
     {
       "cuando": "14-15 dic",
       "texto": "Cumbre del G20 en Miami; México busca firmar un acuerdo arancelario con EE.UU."
-    },
-    {
-      "cuando": "15 dic",
-      "texto": "Cierra la votación del Supremo de Brasil sobre la ley que puede reducir la pena de Bolsonaro"
     }
   ]
 }
