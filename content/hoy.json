@@ -1,44 +1,44 @@
 {
   "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "19:40 h",
   "ciudad": "CDMX",
   "temp": 8,
-  "mercados_nota": "Temperatura: pronóstico del SMN para la mañana (mínima de 7 a 9 °C; sin lectura en tiempo real confirmada). Dólar/peso: apertura del 4 dic (Infobae, con datos de Dow Jones). Nikkei 225 y Kospi: cierres del 4 dic. Bitcoin: nivel del 4 dic (iProfesional). Dow Jones, S&P 500, Nasdaq e IPC: cierres del 3 dic (EFE, TV Azteca). Brent: cierre del 3 dic en Londres (EFE). Oro y euro/peso: datos anteriores.",
+  "mercados_nota": "Temperatura: pronóstico del SMN para la mañana (sin lectura en tiempo real confirmada; se conserva el dato anterior). Dólar/peso y euro/peso: cierre del 4 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500, Nasdaq, IPC y Brent: cierres del 4 dic (TV Azteca, EFE). Oro: cierre Comex del 4 dic (Mining México). Nikkei 225 y Kospi: cierres del 4 dic. Bitcoin: nivel del 4 dic (iProfesional).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.85",
-      "cambio": "+0.87%",
+      "valor": "19.81",
+      "cambio": "+0.50%",
       "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "51,157",
-      "cambio": "-0.20%",
+      "valor": "50,761",
+      "cambio": "-0.77%",
       "nivel": "baja"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,406",
-      "cambio": "+0.06%",
-      "nivel": "sube"
+      "valor": "7,297",
+      "cambio": "-1.47%",
+      "nivel": "baja"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,773",
-      "cambio": "+0.34%",
-      "nivel": "sube"
+      "valor": "24,187",
+      "cambio": "-2.37%",
+      "nivel": "baja"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "92.94 USD",
-      "cambio": "-2.51%",
+      "valor": "91.63 USD",
+      "cambio": "-1.41%",
       "nivel": "baja"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "71,732",
-      "cambio": "-0.48%",
+      "valor": "71,556",
+      "cambio": "-0.25%",
       "nivel": "baja"
     },
     {
@@ -55,14 +55,14 @@
     },
     {
       "nombre": "Euro / peso",
-      "valor": "21.52",
-      "cambio": "+0.04%",
-      "nivel": "sube"
+      "valor": "21.33",
+      "cambio": "-0.11%",
+      "nivel": "baja"
     },
     {
       "nombre": "Oro",
-      "valor": "3,790 USD",
-      "cambio": "+3%",
+      "valor": "3,806 USD",
+      "cambio": "+1.50%",
       "nivel": "sube"
     },
     {
@@ -74,24 +74,24 @@
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Cumbre del Mercosur en Montevideo: Argentina asume la presidencia pro tempore; Trump habla en el Foro de Defensa Reagan"
-    },
-    {
       "cuando": "5 dic",
-      "texto": "Vuelta de la semifinal Cruz Azul vs. Toluca (21:00 h); EE.UU. prevé fusilar al autor de la masacre de Fort Hood"
+      "texto": "Elección presidencial en Gambia; vuelta de la semifinal Cruz Azul vs. Toluca (21:00 h); EE.UU. prevé fusilar al autor de la masacre de Fort Hood"
     },
     {
       "cuando": "6 dic",
       "texto": "Vuelta de la semifinal Chivas vs. Monterrey en el estadio Akron; GP de Abu Dabi, última carrera de la F1"
     },
     {
-      "cuando": "7 dic",
-      "texto": "Argentina vs. España, cuartos de final del Mundial Sub-17 en Catar"
+      "cuando": "9 dic",
+      "texto": "Última decisión de tasas del año de la Reserva Federal de EE.UU."
     },
     {
       "cuando": "14-15 dic",
-      "texto": "Cumbre del G20 en Miami, con asistencia confirmada de Claudia Sheinbaum"
+      "texto": "Cumbre del G20 en Miami; México busca firmar un acuerdo arancelario con EE.UU."
+    },
+    {
+      "cuando": "15 dic",
+      "texto": "Cierra la votación del Supremo de Brasil sobre la ley que puede reducir la pena de Bolsonaro"
     }
   ]
 }

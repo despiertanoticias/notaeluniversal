@@ -1,0 +1,22 @@
+{
+  "titulo": "Wall Street cae y el Nasdaq pierde 2.37%; Nvidia se hunde 7.8% por el retraso de su informe trimestral",
+  "seccion": "economia",
+  "fecha": "2026-12-04T19:36",
+  "resumen": "Las bolsas de Nueva York cerraron a la baja este viernes: el Nasdaq cayó 2.37% a 24,186.78 puntos, el S&P 500 bajó 1.47% a 7,297.07 y el Dow Jones retrocedió 0.77% a 50,760.79. Nvidia se desplomó 7.8% tras reportes de que retrasará la entrega de su informe trimestral 10-Q, y arrastró a otras fabricantes de chips como AMD, Broadcom y Micron. El dato de empleo de noviembre también pesó en el ánimo de los inversionistas.",
+  "cuerpo": "",
+  "imagen_tema": "wallstreet",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "TV Azteca",
+      "enlace": "https://www.tvazteca.com/aztecanoticias/como-cerro-la-bolsa-mexicana-de-valores-hoy-viernes-4-de-diciembre-2026/"
+    },
+    {
+      "medio": "Potosí Noticias",
+      "enlace": "https://potosinoticias.com/2026/12/04/wall-street-cae-hasta-2-37-por-desplome-de-tecnologicas-y-cierra-una-semana-mixta/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

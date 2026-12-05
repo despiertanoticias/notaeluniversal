@@ -1,0 +1,22 @@
+{
+  "titulo": "Estados Unidos pierde 6,000 empleos en noviembre y el desempleo baja a 4%",
+  "seccion": "economia",
+  "fecha": "2026-12-04T19:40",
+  "resumen": "La economía estadounidense perdió 6,000 puestos de trabajo en noviembre, cuando los analistas esperaban una ganancia de unos 86,000, según el informe del Departamento del Trabajo. La tasa de desempleo bajó de 4.1% a 4.0% y los salarios por hora subieron 0.2% en el mes. Las cifras de septiembre y octubre se revisaron a la baja en 78,000 empleos en conjunto, a días de la última decisión de tasas de la Reserva Federal, el 9 de diciembre.",
+  "cuerpo": "",
+  "imagen_tema": "",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Stock Analysis",
+      "enlace": "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+    },
+    {
+      "medio": "The Washington Post",
+      "enlace": "https://washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción La Nota Universal"
+}
