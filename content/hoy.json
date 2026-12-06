@@ -1,9 +1,9 @@
 {
   "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "ciudad": "CDMX",
   "temp": 8,
-  "mercados_nota": "Temperatura: se conserva el dato anterior (SMN prevé mínimas de 4 a 9 °C en la CDMX este sábado; sin lectura en tiempo real confirmada). Dólar/peso y euro/peso: cierre del 4 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500, Nasdaq, IPC y Brent: cierres del viernes 4 dic (TV Azteca, EFE); mercados cerrados el fin de semana. Oro: cierre Comex del 4 dic (Mining México). Nikkei 225 y Kospi: cierres del 4 dic. Bitcoin: nivel del 5 dic (DiarioBitcoin).",
+  "mercados_nota": "Temperatura: se conserva el dato anterior (sin lectura en tiempo real confirmada; el SMN pronosticó para la CDMX este sábado máxima de 24 a 26 °C y mínima de 8 a 10 °C). Dólar/peso y euro/peso: cierre del 4 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500, Nasdaq, IPC y Brent: cierres del viernes 4 dic (TV Azteca, EFE); mercados cerrados el fin de semana. Oro: cierre Comex del 4 dic (Mining México). Nikkei 225 y Kospi: cierres del 4 dic. Bitcoin: nivel aproximado de la tarde del 5 dic y variación en 24 h (Diario Huarpe, con datos de CoinMarketCap).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -67,19 +67,19 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "44,402 USD",
-      "cambio": "-14.02%",
+      "valor": "44,500 USD",
+      "cambio": "-11.50%",
       "nivel": "baja"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Elección presidencial en Gambia; Foro de Doha; vuelta de la semifinal Cruz Azul vs. Toluca (21:00 h); fusilamiento programado de Nidal Hasan"
+      "texto": "Vuelta de la semifinal Cruz Azul vs. Toluca en el Estadio Banorte (21:00 h); recuento de votos en Gambia"
     },
     {
       "cuando": "6 dic",
-      "texto": "Nasdaq estrena su sesión nocturna de 23 horas; GP de Abu Dabi, última carrera de la F1; Chivas vs. Monterrey en el estadio Akron"
+      "texto": "Resultados oficiales de la elección en Gambia; GP de Abu Dabi, última carrera de la F1; Chivas vs. Monterrey en el estadio Akron; Nasdaq estrena su sesión de 23 horas"
     },
     {
       "cuando": "6-10 dic",
