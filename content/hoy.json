@@ -1,9 +1,9 @@
 {
-  "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Domingo 6 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "ciudad": "CDMX",
   "temp": 8,
-  "mercados_nota": "Temperatura: se conserva el dato anterior (sin lectura en tiempo real confirmada; el SMN pronosticó para la CDMX este sábado máxima de 24 a 26 °C y mínima de 8 a 10 °C). Dólar/peso y euro/peso: cierre del 4 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500, Nasdaq, IPC y Brent: cierres del viernes 4 dic (TV Azteca, EFE); mercados cerrados el fin de semana. Oro: cierre Comex del 4 dic (Mining México). Nikkei 225 y Kospi: cierres del 4 dic. Bitcoin: nivel aproximado de la tarde del 5 dic y variación en 24 h (Diario Huarpe, con datos de CoinMarketCap).",
+  "mercados_nota": "Temperatura: se conserva el dato anterior (sin lectura en tiempo real confirmada; para este domingo el SMN prevé en la CDMX mínima de 4 a 6 °C y máxima de 24 a 26 °C, con alerta amarilla por frío en siete alcaldías). Dólar/peso y euro/peso: cierre del 4 dic según Banxico. Dow Jones, S&P 500, Nasdaq, IPC, Brent, oro, Nikkei y Kospi: cierres del viernes 4 dic; mercados cerrados el fin de semana. Bitcoin: nivel de la mañana del 6 dic y variación en 24 h (DiarioBitcoin).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -67,27 +67,27 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "44,500 USD",
-      "cambio": "-11.50%",
-      "nivel": "baja"
+      "valor": "44,855 USD",
+      "cambio": "+1.45%",
+      "nivel": "sube"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Vuelta de la semifinal Cruz Azul vs. Toluca en el Estadio Banorte (21:00 h); recuento de votos en Gambia"
+      "texto": "Vuelta de la semifinal Chivas vs. Monterrey en el estadio Akron (20:07 h); GP de Abu Dabi, última carrera de la F1; resultados oficiales de la elección en Gambia; vence el plazo de Eisenkot para formar gobierno en Israel"
     },
     {
-      "cuando": "6 dic",
-      "texto": "Resultados oficiales de la elección en Gambia; GP de Abu Dabi, última carrera de la F1; Chivas vs. Monterrey en el estadio Akron; Nasdaq estrena su sesión de 23 horas"
-    },
-    {
-      "cuando": "6-10 dic",
-      "texto": "Semana de los Nobel en Estocolmo, con la entrega de premios"
+      "cuando": "8 dic",
+      "texto": "El Parlamento de Sajonia-Anhalt podría elegir al primer jefe de gobierno regional de la ultraderecha AfD en Alemania"
     },
     {
       "cuando": "9 dic",
       "texto": "Última decisión de tasas del año de la Reserva Federal de EE.UU."
+    },
+    {
+      "cuando": "10 y 13 dic",
+      "texto": "Final del Apertura 2026 de la Liga MX: Cruz Azul contra Chivas o Monterrey"
     },
     {
       "cuando": "14-15 dic",
