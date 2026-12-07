@@ -1,14 +1,14 @@
 {
-  "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "18:35 h",
+  "fecha": "Lunes 7 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "ciudad": "CDMX",
-  "temp": 23,
-  "mercados_nota": "Temperatura: lectura de AccuWeather a las 15:36 h del domingo 6 dic en la CDMX; el SMN prevé para el lunes 7 dic mínimas de 4 a 6 °C con alerta amarilla por frío en siete alcaldías. Dólar/peso y euro/peso: cierre del 4 dic según Banxico. Dow Jones, S&P 500, Nasdaq, IPC, Brent, oro, Nikkei y Kospi: cierres del viernes 4 dic; mercados cerrados el fin de semana. Bitcoin: nivel de la tarde del 6 dic y variación en 24 h (DiarioBitcoin).",
+  "temp": 10,
+  "mercados_nota": "Temperatura: lectura del SIMAT a las 5:00 h del lunes 7 dic en la CDMX; el SMN prevé mínima de 7 a 9 °C y máxima de 22 a 24 °C, con alerta amarilla por frío en siete alcaldías. Dólar/peso: apertura del 7 dic según Dow Jones (Infobae). Brent: cotización de la mañana del 7 dic (Reuters). Oro y bitcoin: cotizaciones de la madrugada del 7 dic (Yahoo Finance). Taiex: cierre del 7 dic (EFE). Dow Jones, S&P 500, Nasdaq, IPC, Nikkei y Kospi: cierres del viernes 4 dic. Euro/peso: cierre del 4 dic según Banxico.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.81",
-      "cambio": "+0.50%",
+      "valor": "19.79",
+      "cambio": "+0.07%",
       "nivel": "sube"
     },
     {
@@ -31,9 +31,9 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "91.63 USD",
-      "cambio": "-1.41%",
-      "nivel": "baja"
+      "valor": "93.05 USD",
+      "cambio": "+1.55%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -54,6 +54,12 @@
       "nivel": "baja"
     },
     {
+      "nombre": "Taiex (Taiwán)",
+      "valor": "38,906",
+      "cambio": "-5.02%",
+      "nivel": "baja"
+    },
+    {
       "nombre": "Euro / peso",
       "valor": "21.33",
       "cambio": "-0.11%",
@@ -61,25 +67,25 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,806 USD",
-      "cambio": "+1.50%",
+      "valor": "3,797 USD",
+      "cambio": "+0.36%",
       "nivel": "sube"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "46,627 USD",
-      "cambio": "+5.46%",
+      "valor": "47,030 USD",
+      "cambio": "+7.63%",
       "nivel": "sube"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Vuelta de la semifinal Chivas vs. Monterrey en el estadio Akron (20:07 h); conteo oficial de la segunda vuelta regional en 15 regiones de Perú"
+      "texto": "Sheinbaum anuncia el aumento al salario mínimo para 2027; nominaciones a los Globos de Oro (7:00 h); Hernández de Cos comparece ante la Eurocámara como candidato a presidir el BCE"
     },
     {
-      "cuando": "7 dic",
-      "texto": "Sheinbaum anuncia el aumento al salario mínimo para 2027; arranca en Buffalo, EE.UU., el juicio federal contra Payton Gendron, autor de la masacre racista de 2022"
+      "cuando": "7-9 dic",
+      "texto": "Visita oficial del primer ministro polaco Donald Tusk a China, con reunión con Xi Jinping"
     },
     {
       "cuando": "8 dic",
@@ -91,7 +97,7 @@
     },
     {
       "cuando": "10 y 13 dic",
-      "texto": "Final del Apertura 2026 de la Liga MX: Cruz Azul contra Chivas o Monterrey"
+      "texto": "Final del Apertura 2026: Cruz Azul vs. Chivas (ida en el estadio Banorte, vuelta en el Akron); el 10 también se entregan los Nobel en Estocolmo"
     }
   ]
 }
