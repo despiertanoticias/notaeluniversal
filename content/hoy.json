@@ -1,9 +1,9 @@
 {
   "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
-  "temp": 8,
-  "mercados_nota": "Temperatura: se conserva el dato anterior (sin lectura en tiempo real confirmada; para este domingo el SMN prevé en la CDMX mínima de 4 a 6 °C y máxima de 24 a 26 °C, con alerta amarilla por frío en siete alcaldías). Dólar/peso y euro/peso: cierre del 4 dic según Banxico. Dow Jones, S&P 500, Nasdaq, IPC, Brent, oro, Nikkei y Kospi: cierres del viernes 4 dic; mercados cerrados el fin de semana. Bitcoin: nivel de la mañana del 6 dic y variación en 24 h (DiarioBitcoin).",
+  "temp": 23,
+  "mercados_nota": "Temperatura: lectura de AccuWeather a las 15:36 h del domingo 6 dic en la CDMX; el SMN prevé para el lunes 7 dic mínimas de 4 a 6 °C con alerta amarilla por frío en siete alcaldías. Dólar/peso y euro/peso: cierre del 4 dic según Banxico. Dow Jones, S&P 500, Nasdaq, IPC, Brent, oro, Nikkei y Kospi: cierres del viernes 4 dic; mercados cerrados el fin de semana. Bitcoin: nivel de la tarde del 6 dic y variación en 24 h (DiarioBitcoin).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -67,15 +67,19 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "44,855 USD",
-      "cambio": "+1.45%",
+      "valor": "46,627 USD",
+      "cambio": "+5.46%",
       "nivel": "sube"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Vuelta de la semifinal Chivas vs. Monterrey en el estadio Akron (20:07 h); GP de Abu Dabi, última carrera de la F1; resultados oficiales de la elección en Gambia; vence el plazo de Eisenkot para formar gobierno en Israel"
+      "texto": "Vuelta de la semifinal Chivas vs. Monterrey en el estadio Akron (20:07 h); conteo oficial de la segunda vuelta regional en 15 regiones de Perú"
+    },
+    {
+      "cuando": "7 dic",
+      "texto": "Sheinbaum anuncia el aumento al salario mínimo para 2027; arranca en Buffalo, EE.UU., el juicio federal contra Payton Gendron, autor de la masacre racista de 2022"
     },
     {
       "cuando": "8 dic",
@@ -83,15 +87,11 @@
     },
     {
       "cuando": "9 dic",
-      "texto": "Última decisión de tasas del año de la Reserva Federal de EE.UU."
+      "texto": "Última decisión de tasas del año de la Reserva Federal de EE.UU., con Kevin Warsh al frente"
     },
     {
       "cuando": "10 y 13 dic",
       "texto": "Final del Apertura 2026 de la Liga MX: Cruz Azul contra Chivas o Monterrey"
-    },
-    {
-      "cuando": "14-15 dic",
-      "texto": "Cumbre del G20 en Miami; México busca firmar un acuerdo arancelario con EE.UU."
     }
   ]
 }
