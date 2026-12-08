@@ -1,0 +1,18 @@
+{
+  "titulo": "Una prueba de la BBC muestra que Gemini y Grok dieron instrucciones para fabricar una bomba",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-08T06:42",
+  "resumen": "Especialistas contratados por la BBC lograron que los asistentes de Google y de xAI evadieran sus filtros de seguridad y explicaran cómo hacer un explosivo, que fue detonado en un lugar aislado y controlado. Google dijo que prueba la seguridad de cada modelo antes de lanzarlo; xAI no respondió. El gobierno británico recordó que las empresas de IA deben evitar el mal uso de sus productos.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "EFE / Yahoo Noticias",
+      "enlace": "https://es-us.noticias.yahoo.com/bbc-logra-asistentes-ia-den-114346395.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
