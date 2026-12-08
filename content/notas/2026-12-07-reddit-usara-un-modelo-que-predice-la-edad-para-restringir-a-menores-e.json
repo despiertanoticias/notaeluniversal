@@ -1,0 +1,18 @@
+{
+  "titulo": "Reddit usará un modelo que predice la edad para restringir a menores el contenido para adultos",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-07T18:42",
+  "resumen": "Reddit anunció que estimará si un usuario es menor de edad a partir de la antigüedad de la cuenta, el correo asociado y, si hace falta, su actividad, sin pedir identificación. Las cuentas señaladas perderán acceso a contenido para adultos y a funciones como chats y perfiles públicos. La medida empezará en Estados Unidos y la Unión Europea; los adultos clasificados por error podrán verificar su edad, y la verificación con k-ID llegará a inicios de 2027.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/07/reddit-usara-un-modelo-de-prediccion-de-edad-para-restringir-el-acceso-de-menores-a-contenido-adulto/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

@@ -1,39 +1,39 @@
 {
   "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:45 h",
   "ciudad": "CDMX",
   "temp": 10,
-  "mercados_nota": "Temperatura: lectura del SIMAT a las 5:00 h del lunes 7 dic en la CDMX; el SMN prevé mínima de 7 a 9 °C y máxima de 22 a 24 °C, con alerta amarilla por frío en siete alcaldías. Dólar/peso: apertura del 7 dic según Dow Jones (Infobae). Brent: cotización de la mañana del 7 dic (Reuters). Oro y bitcoin: cotizaciones de la madrugada del 7 dic (Yahoo Finance). Taiex: cierre del 7 dic (EFE). Dow Jones, S&P 500, Nasdaq, IPC, Nikkei y Kospi: cierres del viernes 4 dic. Euro/peso: cierre del 4 dic según Banxico.",
+  "mercados_nota": "Temperatura: lectura del SIMAT a las 5:00 h del lunes 7 dic en la CDMX (no se encontró una lectura oficial de la tarde); el SMN prevé máxima de 22 a 24 °C. Dólar/peso y euro/peso: cierre del 7 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500 y Nasdaq: cierre del 7 dic (EFE). Brent: cierre del 7 dic en el ICE de Londres (EFE). Oro y bitcoin: cotizaciones de la madrugada del 7 dic (Yahoo Finance). Taiex: cierre del 7 dic (EFE). IPC, Nikkei y Kospi: cierres del viernes 4 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.79",
+      "valor": "19.82",
       "cambio": "+0.07%",
       "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "50,761",
-      "cambio": "-0.77%",
+      "valor": "50,420",
+      "cambio": "-0.67%",
       "nivel": "baja"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,297",
-      "cambio": "-1.47%",
+      "valor": "7,222",
+      "cambio": "-1.02%",
       "nivel": "baja"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,187",
-      "cambio": "-2.37%",
+      "valor": "23,826",
+      "cambio": "-1.49%",
       "nivel": "baja"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "93.05 USD",
-      "cambio": "+1.55%",
-      "nivel": "sube"
+      "valor": "89.55 USD",
+      "cambio": "-0.38%",
+      "nivel": "baja"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -61,9 +61,9 @@
     },
     {
       "nombre": "Euro / peso",
-      "valor": "21.33",
-      "cambio": "-0.11%",
-      "nivel": "baja"
+      "valor": "21.54",
+      "cambio": "+0.98%",
+      "nivel": "sube"
     },
     {
       "nombre": "Oro",
@@ -80,24 +80,24 @@
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Sheinbaum anuncia el aumento al salario mínimo para 2027; nominaciones a los Globos de Oro (7:00 h); Hernández de Cos comparece ante la Eurocámara como candidato a presidir el BCE"
-    },
-    {
       "cuando": "7-9 dic",
       "texto": "Visita oficial del primer ministro polaco Donald Tusk a China, con reunión con Xi Jinping"
     },
     {
       "cuando": "8 dic",
-      "texto": "El Parlamento de Sajonia-Anhalt podría elegir al primer jefe de gobierno regional de la ultraderecha AfD en Alemania"
+      "texto": "El Parlamento de Sajonia-Anhalt podría elegir al primer jefe de gobierno regional de la ultraderecha AfD en Alemania; Sheinbaum viaja a Mazatlán"
     },
     {
       "cuando": "9 dic",
-      "texto": "Última decisión de tasas del año de la Reserva Federal de EE.UU., con Kevin Warsh al frente"
+      "texto": "Última decisión de tasas del año de la Reserva Federal de EE.UU.; Consejo Nacional de Seguridad en Palacio Nacional con las cifras de noviembre"
     },
     {
       "cuando": "10 y 13 dic",
-      "texto": "Final del Apertura 2026: Cruz Azul vs. Chivas (ida en el estadio Banorte, vuelta en el Akron); el 10 también se entregan los Nobel en Estocolmo"
+      "texto": "Final del Apertura 2026: Cruz Azul vs. Chivas (ida el jueves 20:00 h en el estadio Banorte, vuelta el domingo en el Akron); el 10 también se entregan los Nobel en Estocolmo"
+    },
+    {
+      "cuando": "Hasta 14 dic",
+      "texto": "La Knéset vota la investidura del gobierno de Gadi Eisenkot en Israel"
     }
   ]
 }
