@@ -1,15 +1,15 @@
 {
-  "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Miércoles 9 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: lectura del SIMAT a las 5:00 h del martes 8 dic en la CDMX (no se encontró una lectura más reciente); el SMN prevé máxima de 23 a 25 °C. Dólar/peso y euro/peso: cierre del 8 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500 y Nasdaq: cierre del 8 dic (EFE). S&P/BMV IPC: cierre del 8 dic (El CEO). Brent: cierre del 8 dic (AFP). Nikkei y Kospi: cierre del 8 dic (TradingKey). Taiex: cierre del 7 dic (EFE). Oro y bitcoin: cotizaciones de la madrugada del 7 dic (Yahoo Finance).",
+  "mercados_nota": "Temperatura: mínima prevista para la mañana del miércoles 9 dic en la CDMX (El Informador; máxima de 23 °C); no se encontró una lectura en tiempo real. Dólar/peso: apertura del 9 dic (El Congresista). Dow Jones, S&P 500, Nasdaq, S&P/BMV IPC y euro/peso: cierre del 8 dic. Brent, oro y bitcoin: cotizaciones de la mañana del 9 dic (Economies.com); cambios de oro y bitcoin calculados frente al dato anterior publicado. Nikkei y Kospi: cierre del 9 dic (TradingKey). Taiex: cierre del 7 dic (EFE).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
       "valor": "19.88",
-      "cambio": "+0.28%",
-      "nivel": "sube"
+      "cambio": "+0.01%",
+      "nivel": "igual"
     },
     {
       "nombre": "Dow Jones",
@@ -31,9 +31,9 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "90.75 USD",
-      "cambio": "+0.96%",
-      "nivel": "sube"
+      "valor": "90.62 USD",
+      "cambio": "-0.14%",
+      "nivel": "baja"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -43,15 +43,15 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "60,012",
-      "cambio": "+0.65%",
-      "nivel": "sube"
+      "valor": "59,355",
+      "cambio": "-1.10%",
+      "nivel": "baja"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,328",
-      "cambio": "+2.00%",
-      "nivel": "sube"
+      "valor": "5,261",
+      "cambio": "-1.27%",
+      "nivel": "baja"
     },
     {
       "nombre": "Taiex (Taiwán)",
@@ -67,29 +67,29 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,797 USD",
-      "cambio": "+0.36%",
+      "valor": "3,798 USD",
+      "cambio": "+0.03%",
       "nivel": "sube"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "47,030 USD",
-      "cambio": "+7.63%",
+      "valor": "48,375 USD",
+      "cambio": "+2.86%",
       "nivel": "sube"
     }
   ],
   "agenda": [
     {
-      "cuando": "9 dic",
-      "texto": "La Reserva Federal anuncia su decisión de tasas a las 13:00 h (CDMX); se espera un alza de un cuarto de punto. Consejo Nacional de Seguridad Pública en Palacio Nacional"
+      "cuando": "Hoy 13:00",
+      "texto": "La Reserva Federal anuncia su decisión de tasas; se espera un alza de un cuarto de punto. Arsenal vs. Real Madrid y Liverpool vs. Porto en la Champions"
     },
     {
       "cuando": "10 dic",
-      "texto": "Conferencia anual de fin de año de Vladímir Putin; entrega de los Nobel en Estocolmo; ida de la final Cruz Azul vs. Chivas (20:00 h, estadio Banorte)"
+      "texto": "Entrega del Nobel de la Paz a Navi Pillay en Oslo; conferencia anual de Vladímir Putin; ida de la final Cruz Azul vs. Chivas (20:00 h)"
     },
     {
       "cuando": "11 dic",
-      "texto": "Vence el plazo para financiar al gobierno de EE.UU.; el Senado debe votar la prórroga aprobada por la Cámara"
+      "texto": "Vence el plazo para financiar al gobierno de EE.UU.; el Senado debe votar la prórroga"
     },
     {
       "cuando": "Hasta 14 dic",
@@ -97,7 +97,7 @@
     },
     {
       "cuando": "14-15 dic",
-      "texto": "Cumbre del G20 en Miami; Rusia enviará al canciller Serguéi Lavrov"
+      "texto": "Cumbre del G20 en Miami"
     }
   ]
 }
