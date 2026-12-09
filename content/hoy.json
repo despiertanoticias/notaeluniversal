@@ -1,44 +1,44 @@
 {
   "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:55 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: lectura del SIMAT a las 5:00 h del martes 8 dic en la CDMX; el SMN prevé máxima de 23 a 25 °C. Dólar/peso: apertura del 8 dic según Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 7 dic (EFE). S&P/BMV IPC: cierre del 7 dic (EFE). Nikkei y Kospi: cierre del 8 dic (TradingKey). Brent: cierre del 7 dic en el ICE de Londres (EFE). Taiex: cierre del 7 dic (EFE). Euro/peso: cierre del 7 dic (Banxico). Oro y bitcoin: cotizaciones de la madrugada del 7 dic (Yahoo Finance).",
+  "mercados_nota": "Temperatura: lectura del SIMAT a las 5:00 h del martes 8 dic en la CDMX (no se encontró una lectura más reciente); el SMN prevé máxima de 23 a 25 °C. Dólar/peso y euro/peso: cierre del 8 dic según Banxico (Heraldo Binario). Dow Jones, S&P 500 y Nasdaq: cierre del 8 dic (EFE). S&P/BMV IPC: cierre del 8 dic (El CEO). Brent: cierre del 8 dic (AFP). Nikkei y Kospi: cierre del 8 dic (TradingKey). Taiex: cierre del 7 dic (EFE). Oro y bitcoin: cotizaciones de la madrugada del 7 dic (Yahoo Finance).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.86",
-      "cambio": "+0.16%",
+      "valor": "19.88",
+      "cambio": "+0.28%",
       "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "50,420",
-      "cambio": "-0.67%",
-      "nivel": "baja"
+      "valor": "50,739",
+      "cambio": "+0.63%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,222",
-      "cambio": "-1.02%",
-      "nivel": "baja"
+      "valor": "7,257",
+      "cambio": "+0.48%",
+      "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "23,826",
-      "cambio": "-1.49%",
-      "nivel": "baja"
+      "valor": "24,026",
+      "cambio": "+0.84%",
+      "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.55 USD",
-      "cambio": "-0.38%",
-      "nivel": "baja"
+      "valor": "90.75 USD",
+      "cambio": "+0.96%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "70,973",
-      "cambio": "-0.81%",
+      "valor": "70,872",
+      "cambio": "-0.14%",
       "nivel": "baja"
     },
     {
@@ -61,8 +61,8 @@
     },
     {
       "nombre": "Euro / peso",
-      "valor": "21.54",
-      "cambio": "+0.98%",
+      "valor": "21.59",
+      "cambio": "+0.23%",
       "nivel": "sube"
     },
     {
@@ -80,16 +80,16 @@
   ],
   "agenda": [
     {
-      "cuando": "8-10 dic",
-      "texto": "Conferencia de la ONU sobre el Agua en Abu Dabi, coorganizada por Emiratos Árabes Unidos y Senegal"
-    },
-    {
       "cuando": "9 dic",
-      "texto": "Decisión de tasas de la Reserva Federal de EE.UU. (se espera un alza); Consejo Nacional de Seguridad en Palacio Nacional con las cifras de noviembre"
+      "texto": "La Reserva Federal anuncia su decisión de tasas a las 13:00 h (CDMX); se espera un alza de un cuarto de punto. Consejo Nacional de Seguridad Pública en Palacio Nacional"
     },
     {
-      "cuando": "10 y 13 dic",
-      "texto": "Final del Apertura 2026: Cruz Azul vs. Chivas (ida el jueves 20:00 h en el estadio Banorte, vuelta el domingo en el Akron); el 10 también se entregan los Nobel en Estocolmo"
+      "cuando": "10 dic",
+      "texto": "Conferencia anual de fin de año de Vladímir Putin; entrega de los Nobel en Estocolmo; ida de la final Cruz Azul vs. Chivas (20:00 h, estadio Banorte)"
+    },
+    {
+      "cuando": "11 dic",
+      "texto": "Vence el plazo para financiar al gobierno de EE.UU.; el Senado debe votar la prórroga aprobada por la Cámara"
     },
     {
       "cuando": "Hasta 14 dic",
