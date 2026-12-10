@@ -1,45 +1,45 @@
 {
   "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:40 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: mínima prevista para la mañana del miércoles 9 dic en la CDMX (El Informador; máxima de 23 °C); no se encontró una lectura en tiempo real. Dólar/peso: apertura del 9 dic (El Congresista). Dow Jones, S&P 500, Nasdaq, S&P/BMV IPC y euro/peso: cierre del 8 dic. Brent, oro y bitcoin: cotizaciones de la mañana del 9 dic (Economies.com); cambios de oro y bitcoin calculados frente al dato anterior publicado. Nikkei y Kospi: cierre del 9 dic (TradingKey). Taiex: cierre del 7 dic (EFE).",
+  "mercados_nota": "Temperatura: dato anterior, mínima de la mañana del miércoles 9 dic en la CDMX (no se encontró una lectura más reciente); la máxima prevista era de 24 a 26 °C. Dólar/peso y S&P/BMV IPC: cierre del 9 dic (EFE y Banxico). Dow Jones, S&P 500, Nasdaq, oro (futuros) y bitcoin: 9 dic (Vista Partners). Brent: 9 dic (El Periódico de la Energía). Nikkei y Kospi: cierre del 9 dic (TradingKey). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.88",
+      "valor": "19.77",
+      "cambio": "-0.55%",
+      "nivel": "baja"
+    },
+    {
+      "nombre": "Dow Jones",
+      "valor": "50,735",
+      "cambio": "-0.01%",
+      "nivel": "igual"
+    },
+    {
+      "nombre": "S&P 500",
+      "valor": "7,258",
       "cambio": "+0.01%",
       "nivel": "igual"
     },
     {
-      "nombre": "Dow Jones",
-      "valor": "50,739",
-      "cambio": "+0.63%",
-      "nivel": "sube"
-    },
-    {
-      "nombre": "S&P 500",
-      "valor": "7,257",
-      "cambio": "+0.48%",
-      "nivel": "sube"
-    },
-    {
       "nombre": "Nasdaq",
-      "valor": "24,026",
-      "cambio": "+0.84%",
+      "valor": "24,063",
+      "cambio": "+0.16%",
       "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "90.62 USD",
-      "cambio": "-0.14%",
+      "valor": "89.68 USD",
+      "cambio": "-1.18%",
       "nivel": "baja"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "70,872",
-      "cambio": "-0.14%",
-      "nivel": "baja"
+      "valor": "71,062",
+      "cambio": "+0.27%",
+      "nivel": "sube"
     },
     {
       "nombre": "Nikkei 225",
@@ -67,33 +67,33 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,798 USD",
-      "cambio": "+0.03%",
+      "valor": "3,865 USD",
+      "cambio": "+1.79%",
       "nivel": "sube"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "48,375 USD",
-      "cambio": "+2.86%",
+      "valor": "50,280 USD",
+      "cambio": "+6.07%",
       "nivel": "sube"
     }
   ],
   "agenda": [
     {
-      "cuando": "Hoy 13:00",
-      "texto": "La Reserva Federal anuncia su decisión de tasas; se espera un alza de un cuarto de punto. Arsenal vs. Real Madrid y Liverpool vs. Porto en la Champions"
+      "cuando": "10 dic",
+      "texto": "La Knéset vota la investidura del gobierno de Gadi Eisenkot en Israel (14:00, hora local)"
     },
     {
       "cuando": "10 dic",
-      "texto": "Entrega del Nobel de la Paz a Navi Pillay en Oslo; conferencia anual de Vladímir Putin; ida de la final Cruz Azul vs. Chivas (20:00 h)"
+      "texto": "Entrega de los premios Nobel en Oslo y Estocolmo; conferencia anual de Vladímir Putin; ida de la final Cruz Azul vs. Chivas (20:00 h)"
+    },
+    {
+      "cuando": "10 dic",
+      "texto": "La Cámara de Diputados de Perú vota la censura al canciller Carlos Espá"
     },
     {
       "cuando": "11 dic",
-      "texto": "Vence el plazo para financiar al gobierno de EE.UU.; el Senado debe votar la prórroga"
-    },
-    {
-      "cuando": "Hasta 14 dic",
-      "texto": "La Knéset vota la investidura del gobierno de Gadi Eisenkot en Israel"
+      "texto": "Vence el plazo para financiar al gobierno de EE.UU.; Francia debatiría mociones de censura contra Sébastien Lecornu"
     },
     {
       "cuando": "14-15 dic",
