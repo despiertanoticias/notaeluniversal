@@ -1,15 +1,15 @@
 {
-  "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Jueves 10 de diciembre de 2026",
+  "actualizado": "06:35 h",
   "ciudad": "CDMX",
-  "temp": 9,
-  "mercados_nota": "Temperatura: dato anterior, mínima de la mañana del miércoles 9 dic en la CDMX (no se encontró una lectura más reciente); la máxima prevista era de 24 a 26 °C. Dólar/peso y S&P/BMV IPC: cierre del 9 dic (EFE y Banxico). Dow Jones, S&P 500, Nasdaq, oro (futuros) y bitcoin: 9 dic (Vista Partners). Brent: 9 dic (El Periódico de la Energía). Nikkei y Kospi: cierre del 9 dic (TradingKey). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
+  "temp": 11,
+  "mercados_nota": "Temperatura: 11 °C a las 5:00 h del 10 dic (SIMAT); el SMN prevé máxima de 20 a 22 °C. Dólar/peso: apertura del 10 dic (Infobae). Dow Jones, S&P 500, Nasdaq y S&P/BMV IPC: cierre del 9 dic. Nikkei y Kospi: cierre del 10 dic (AP). Brent: mañana del 10 dic (AP). Oro (al contado) y bitcoin: mañana del 10 dic (Estrategias de Inversión). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.77",
-      "cambio": "-0.55%",
-      "nivel": "baja"
+      "valor": "19.81",
+      "cambio": "+0.21%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
@@ -31,9 +31,9 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.68 USD",
-      "cambio": "-1.18%",
-      "nivel": "baja"
+      "valor": "90.07 USD",
+      "cambio": "+0.4%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -43,15 +43,15 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "59,355",
-      "cambio": "-1.10%",
-      "nivel": "baja"
+      "valor": "59,814",
+      "cambio": "+0.77%",
+      "nivel": "sube"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,261",
-      "cambio": "-1.27%",
-      "nivel": "baja"
+      "valor": "5,351",
+      "cambio": "+1.7%",
+      "nivel": "sube"
     },
     {
       "nombre": "Taiex (Taiwán)",
@@ -67,33 +67,33 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,865 USD",
-      "cambio": "+1.79%",
-      "nivel": "sube"
+      "valor": "3,775 USD",
+      "cambio": "-1.6%",
+      "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "50,280 USD",
-      "cambio": "+6.07%",
-      "nivel": "sube"
+      "valor": "48,169 USD",
+      "cambio": "-1.13%",
+      "nivel": "baja"
     }
   ],
   "agenda": [
     {
-      "cuando": "10 dic",
-      "texto": "La Knéset vota la investidura del gobierno de Gadi Eisenkot en Israel (14:00, hora local)"
+      "cuando": "Hoy",
+      "texto": "La Knéset vota el gobierno de Gadi Eisenkot en Israel (17:30, hora local; 9:30 en la CDMX)"
     },
     {
-      "cuando": "10 dic",
-      "texto": "Entrega de los premios Nobel en Oslo y Estocolmo; conferencia anual de Vladímir Putin; ida de la final Cruz Azul vs. Chivas (20:00 h)"
+      "cuando": "Hoy",
+      "texto": "Ceremonias de los premios Nobel en Oslo y Estocolmo; la Cámara de Diputados de Perú debate la censura al canciller Carlos Espá"
     },
     {
-      "cuando": "10 dic",
-      "texto": "La Cámara de Diputados de Perú vota la censura al canciller Carlos Espá"
+      "cuando": "Hoy",
+      "texto": "Final de ida del Apertura 2026: Cruz Azul vs. Chivas, en el Estadio Banorte (20:00); la vuelta es el domingo 13"
     },
     {
-      "cuando": "11 dic",
-      "texto": "Vence el plazo para financiar al gobierno de EE.UU.; Francia debatiría mociones de censura contra Sébastien Lecornu"
+      "cuando": "12 dic",
+      "texto": "Inicia el cierre parcial del gobierno de EE.UU. (00:00) si el Congreso no aprueba fondos antes"
     },
     {
       "cuando": "14-15 dic",

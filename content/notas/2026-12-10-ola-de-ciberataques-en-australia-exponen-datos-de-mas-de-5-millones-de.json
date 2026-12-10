@@ -1,0 +1,18 @@
+{
+  "titulo": "Ola de ciberataques en Australia: exponen datos de más de 5 millones de personas y Woolworths sigue sin ventas en línea",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-10T06:24",
+  "resumen": "Australia Post informó del acceso no autorizado a datos personales de más de cinco millones de personas, mientras la cadena de supermercados Woolworths mantiene fuera de servicio sus plataformas en línea y el banco NAB atribuyó la caída de su banca digital a un ataque de saturación. La agencia australiana de ciberinteligencia alertó de una falla crítica en .NET Framework, de Microsoft, que ya está siendo explotada. El primer ministro, Anthony Albanese, dijo que no hay indicios de un Estado extranjero detrás, aunque no se ha descartado.",
+  "cuerpo": "",
+  "imagen_tema": "tech2",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "ABC News Australia",
+      "enlace": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
