@@ -1,0 +1,22 @@
+{
+  "titulo": "Jensen Huang se disculpa ante el Congreso de EE.UU. por su relación con una presunta espía china",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-10T18:44",
+  "resumen": "En su testimonio escrito ante el Comité de Inteligencia de la Cámara de Representantes, el director de Nvidia, Jensen Huang, calificó de \"grave error personal\" su relación con Alice Huang, exejecutiva de Megaspeed sospechosa de espiar para China. Reconoció que no protegió sus dispositivos como se esperaba, aunque dijo no hallar indicios de intrusión, y propuso un modelo para rastrear chips y evitar su contrabando. El consejero jurídico de Nvidia contradijo su versión sobre cuándo supo de la inclusión de Megaspeed en una lista restringida.",
+  "cuerpo": "",
+  "imagen_tema": "capitolio_eeuu",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Quartz",
+      "enlace": "https://qz.com/jensen-huang-apology-written-testimony-house-intelligence-121026"
+    },
+    {
+      "medio": "CBS News",
+      "enlace": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

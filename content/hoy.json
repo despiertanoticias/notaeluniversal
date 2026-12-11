@@ -1,45 +1,45 @@
 {
   "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "06:35 h",
+  "actualizado": "19:05 h",
   "ciudad": "CDMX",
   "temp": 11,
-  "mercados_nota": "Temperatura: 11 °C a las 5:00 h del 10 dic (SIMAT); el SMN prevé máxima de 20 a 22 °C. Dólar/peso: apertura del 10 dic (Infobae). Dow Jones, S&P 500, Nasdaq y S&P/BMV IPC: cierre del 9 dic. Nikkei y Kospi: cierre del 10 dic (AP). Brent: mañana del 10 dic (AP). Oro (al contado) y bitcoin: mañana del 10 dic (Estrategias de Inversión). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
+  "mercados_nota": "Temperatura: 11 °C a las 5:00 h del 10 dic (SIMAT); no se encontró una lectura más reciente. Dólar/peso: cierre del 10 dic (Banxico, vía La Jornada). Dow Jones, S&P 500 y Nasdaq: cierre del 10 dic (EFE). S&P/BMV IPC: cierre del 10 dic (Investing.com). Brent: mañana del 10 dic (Profile News). Oro y bitcoin: cierre de Wall Street del 10 dic (EFE); el cambio de bitcoin es frente a la lectura de la mañana. Nikkei y Kospi: cierre del 10 dic (AP). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.81",
-      "cambio": "+0.21%",
+      "valor": "20.01",
+      "cambio": "+1.22%",
       "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "50,735",
-      "cambio": "-0.01%",
-      "nivel": "igual"
+      "valor": "49,148",
+      "cambio": "-3.13%",
+      "nivel": "baja"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,258",
-      "cambio": "+0.01%",
-      "nivel": "igual"
+      "valor": "7,046",
+      "cambio": "-2.91%",
+      "nivel": "baja"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,063",
-      "cambio": "+0.16%",
-      "nivel": "sube"
+      "valor": "23,334",
+      "cambio": "-3.03%",
+      "nivel": "baja"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "90.07 USD",
-      "cambio": "+0.4%",
-      "nivel": "sube"
+      "valor": "89.44 USD",
+      "cambio": "-0.29%",
+      "nivel": "baja"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "71,062",
-      "cambio": "+0.27%",
-      "nivel": "sube"
+      "valor": "69,441",
+      "cambio": "-2.28%",
+      "nivel": "baja"
     },
     {
       "nombre": "Nikkei 225",
@@ -67,37 +67,37 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,775 USD",
-      "cambio": "-1.6%",
+      "valor": "3,715 USD",
+      "cambio": "-2.28%",
       "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "48,169 USD",
-      "cambio": "-1.13%",
+      "valor": "47,206 USD",
+      "cambio": "-2.0%",
       "nivel": "baja"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "La Knéset vota el gobierno de Gadi Eisenkot en Israel (17:30, hora local; 9:30 en la CDMX)"
-    },
-    {
-      "cuando": "Hoy",
-      "texto": "Ceremonias de los premios Nobel en Oslo y Estocolmo; la Cámara de Diputados de Perú debate la censura al canciller Carlos Espá"
-    },
-    {
-      "cuando": "Hoy",
       "texto": "Final de ida del Apertura 2026: Cruz Azul vs. Chivas, en el Estadio Banorte (20:00); la vuelta es el domingo 13"
     },
     {
-      "cuando": "12 dic",
-      "texto": "Inicia el cierre parcial del gobierno de EE.UU. (00:00) si el Congreso no aprueba fondos antes"
+      "cuando": "11 dic",
+      "texto": "Vence a medianoche el financiamiento del gobierno de EE.UU.; el Senado prepara la votación de un plan temporal hasta el 19 de marzo"
     },
     {
       "cuando": "14-15 dic",
       "texto": "Cumbre del G20 en Miami"
+    },
+    {
+      "cuando": "18 dic",
+      "texto": "Sentencia federal de Luigi Mangione en Nueva York"
+    },
+    {
+      "cuando": "6 ene",
+      "texto": "Toma de posesión de Lula da Silva para su cuarto mandato en Brasil"
     }
   ]
 }

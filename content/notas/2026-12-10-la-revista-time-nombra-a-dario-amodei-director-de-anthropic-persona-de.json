@@ -1,0 +1,22 @@
+{
+  "titulo": "La revista Time nombra a Dario Amodei, director de Anthropic, Persona del Año 2026",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-10T18:56",
+  "resumen": "Time eligió a Dario Amodei, cofundador y director ejecutivo de Anthropic, como su Persona del Año 2026. La revista explicó que lo escogió por impulsar una nueva forma de inteligencia, por hablar tanto de las promesas como de los riesgos de la IA y por encabezar la carrera del sector. Recordó que Claude es usado por más de la mitad de las empresas de la lista Fortune 500 y que la salida a bolsa de Anthropic, con una valoración de 1.5 billones de dólares, fue una de las historias de negocios del año.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Time",
+      "enlace": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+    },
+    {
+      "medio": "ABC News",
+      "enlace": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción La Nota Universal"
+}
