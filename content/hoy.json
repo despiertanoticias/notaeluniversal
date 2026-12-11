@@ -1,15 +1,15 @@
 {
-  "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "19:05 h",
+  "fecha": "Viernes 11 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "ciudad": "CDMX",
-  "temp": 11,
-  "mercados_nota": "Temperatura: 11 °C a las 5:00 h del 10 dic (SIMAT); no se encontró una lectura más reciente. Dólar/peso: cierre del 10 dic (Banxico, vía La Jornada). Dow Jones, S&P 500 y Nasdaq: cierre del 10 dic (EFE). S&P/BMV IPC: cierre del 10 dic (Investing.com). Brent: mañana del 10 dic (Profile News). Oro y bitcoin: cierre de Wall Street del 10 dic (EFE); el cambio de bitcoin es frente a la lectura de la mañana. Nikkei y Kospi: cierre del 10 dic (AP). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
+  "temp": 9,
+  "mercados_nota": "Temperatura: mínima pronosticada para la mañana del 11 dic en la CDMX (El Financiero); no se encontró una lectura en tiempo real. Dólar/peso: apertura del 11 dic (Dow Jones, vía Infobae). Brent: 5:33 h (hora del Este) del 11 dic (DiarioBitcoin con datos de CNBC). Kospi: cierre del 11 dic (Seoul Economic Daily). Dow Jones, S&P 500 y Nasdaq: cierre del 10 dic (EFE). S&P/BMV IPC: cierre del 10 dic (Investing.com). Oro y bitcoin: cierre de Wall Street del 10 dic (EFE). Nikkei: cierre del 10 dic (AP). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "20.01",
-      "cambio": "+1.22%",
-      "nivel": "sube"
+      "valor": "19.91",
+      "cambio": "-0.55%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
@@ -31,8 +31,8 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.44 USD",
-      "cambio": "-0.29%",
+      "valor": "85.75 USD",
+      "cambio": "-4.6%",
       "nivel": "baja"
     },
     {
@@ -49,9 +49,9 @@
     },
     {
       "nombre": "Kospi",
-      "valor": "5,351",
-      "cambio": "+1.7%",
-      "nivel": "sube"
+      "valor": "5,064",
+      "cambio": "-5.36%",
+      "nivel": "baja"
     },
     {
       "nombre": "Taiex (Taiwán)",
@@ -81,15 +81,15 @@
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Final de ida del Apertura 2026: Cruz Azul vs. Chivas, en el Estadio Banorte (20:00); la vuelta es el domingo 13"
+      "texto": "Vence a medianoche el financiamiento del gobierno de EE.UU.; el Senado vota una prórroga hasta el 19 de marzo"
     },
     {
-      "cuando": "11 dic",
-      "texto": "Vence a medianoche el financiamiento del gobierno de EE.UU.; el Senado prepara la votación de un plan temporal hasta el 19 de marzo"
+      "cuando": "13 dic",
+      "texto": "Vuelta de la final del Apertura 2026: Chivas vs. Cruz Azul (20:07); la Máquina ganó 2-1 la ida"
     },
     {
       "cuando": "14-15 dic",
-      "texto": "Cumbre del G20 en Miami"
+      "texto": "Cumbre del G20 en Miami, con la asistencia confirmada de Xi Jinping"
     },
     {
       "cuando": "18 dic",
