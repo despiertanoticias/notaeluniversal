@@ -1,38 +1,38 @@
 {
   "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: mínima pronosticada para la mañana del 11 dic en la CDMX (El Financiero); no se encontró una lectura en tiempo real. Dólar/peso: apertura del 11 dic (Dow Jones, vía Infobae). Brent: 5:33 h (hora del Este) del 11 dic (DiarioBitcoin con datos de CNBC). Kospi: cierre del 11 dic (Seoul Economic Daily). Dow Jones, S&P 500 y Nasdaq: cierre del 10 dic (EFE). S&P/BMV IPC: cierre del 10 dic (Investing.com). Oro y bitcoin: cierre de Wall Street del 10 dic (EFE). Nikkei: cierre del 10 dic (AP). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
+  "mercados_nota": "Temperatura: no se encontró una lectura en tiempo real; se conserva la mínima pronosticada para la mañana del 11 dic (El Financiero). Dólar/peso: cierre del 11 dic (Investing.com). Dow Jones, S&P 500 y Nasdaq: cierre del 11 dic (El Tiempo Latino). Brent, oro y bitcoin: cierre del 11 dic (FM Luzu). Kospi: cierre del 11 dic (Seoul Economic Daily). S&P/BMV IPC: cierre del 10 dic (Investing.com); el 11 dic cerró con un avance marginal sin cifra publicada. Nikkei: cierre del 10 dic (AP). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.91",
-      "cambio": "-0.55%",
+      "valor": "19.83",
+      "cambio": "-0.89%",
       "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "49,148",
-      "cambio": "-3.13%",
+      "valor": "48,994",
+      "cambio": "-0.31%",
       "nivel": "baja"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,046",
-      "cambio": "-2.91%",
-      "nivel": "baja"
+      "valor": "7,066",
+      "cambio": "+0.28%",
+      "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "23,334",
-      "cambio": "-3.03%",
-      "nivel": "baja"
+      "valor": "23,588",
+      "cambio": "+1.09%",
+      "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "85.75 USD",
-      "cambio": "-4.6%",
+      "valor": "84.40 USD",
+      "cambio": "-5.74%",
       "nivel": "baja"
     },
     {
@@ -67,21 +67,25 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,715 USD",
-      "cambio": "-2.28%",
-      "nivel": "baja"
+      "valor": "3,719 USD",
+      "cambio": "+0.97%",
+      "nivel": "sube"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "47,206 USD",
-      "cambio": "-2.0%",
+      "valor": "46,456 USD",
+      "cambio": "-0.89%",
       "nivel": "baja"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Vence a medianoche el financiamiento del gobierno de EE.UU.; el Senado vota una prórroga hasta el 19 de marzo"
+      "texto": "Final de la Copa NBA en Indianápolis: Spurs vs. Celtics (19:00 h de la CDMX)"
+    },
+    {
+      "cuando": "12 dic",
+      "texto": "Tyson Fury vs. Anthony Joshua en el Principality Stadium de Cardiff"
     },
     {
       "cuando": "13 dic",
@@ -89,15 +93,11 @@
     },
     {
       "cuando": "14-15 dic",
-      "texto": "Cumbre del G20 en Miami, con la asistencia confirmada de Xi Jinping"
+      "texto": "Cumbre del G20 en Miami, con Xi Jinping y Claudia Sheinbaum"
     },
     {
-      "cuando": "18 dic",
-      "texto": "Sentencia federal de Luigi Mangione en Nueva York"
-    },
-    {
-      "cuando": "6 ene",
-      "texto": "Toma de posesión de Lula da Silva para su cuarto mandato en Brasil"
+      "cuando": "31 dic",
+      "texto": "Inicia la tregua de Año Nuevo entre Rusia y Ucrania anunciada por Trump (hasta el 2 de enero)"
     }
   ]
 }

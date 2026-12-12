@@ -1,0 +1,18 @@
+{
+  "titulo": "OpenAI apaga GPT-5 y o3 en su API y pide a los desarrolladores migrar a GPT-6.2 Sol",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-11T18:45",
+  "resumen": "Desde este 11 de diciembre, OpenAI dejó de responder solicitudes a GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 Pro, o3 y o3-pro en su API, retiro que anunció hace seis meses. La empresa recomienda usar gpt-6.2-sol en lugar de GPT-5 y o3, gpt-6.1-terra para GPT-5 mini y gpt-6-luna para GPT-5 nano. El 14 de enero de 2027 dejará de ofrecer GPT-4o y GPT-4.1.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/11/openai-apago-gpt-5-y-o3-en-su-api-y-pide-pasar-a-gpt-62-sol/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
