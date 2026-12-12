@@ -1,9 +1,9 @@
 {
-  "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Sábado 12 de diciembre de 2026",
+  "actualizado": "06:35 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: no se encontró una lectura en tiempo real; se conserva la mínima pronosticada para la mañana del 11 dic (El Financiero). Dólar/peso: cierre del 11 dic (Investing.com). Dow Jones, S&P 500 y Nasdaq: cierre del 11 dic (El Tiempo Latino). Brent, oro y bitcoin: cierre del 11 dic (FM Luzu). Kospi: cierre del 11 dic (Seoul Economic Daily). S&P/BMV IPC: cierre del 10 dic (Investing.com); el 11 dic cerró con un avance marginal sin cifra publicada. Nikkei: cierre del 10 dic (AP). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
+  "mercados_nota": "Temperatura: sin lectura en tiempo real; se usa el punto medio de la mínima pronosticada para el 12 dic (8 a 10 °C, UnoTV). Mercados: cierres del viernes 11 dic; sin sesión el fin de semana. Dólar/peso: cierre del 11 dic (Investing.com; El Financiero/Bloomberg reporta 19.84). Dow Jones, S&P 500 y Nasdaq: cierre del 11 dic (El Tiempo Latino / Portfolio Terminal). Brent, oro y bitcoin: cierre del 11 dic (FM Luzu). Kospi: cierre del 11 dic (Seoul Economic Daily). S&P/BMV IPC: cierre del 10 dic (Investing.com). Nikkei: cierre del 10 dic (AP). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -81,11 +81,11 @@
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Final de la Copa NBA en Indianápolis: Spurs vs. Celtics (19:00 h de la CDMX)"
+      "texto": "León XIV oficia la misa de la Virgen de Guadalupe en la iglesia nacional de México en Roma"
     },
     {
-      "cuando": "12 dic",
-      "texto": "Tyson Fury vs. Anthony Joshua en el Principality Stadium de Cardiff"
+      "cuando": "Hoy",
+      "texto": "Marchas rivales en Tel Aviv: protesta convocada por Netanyahu y mitin de apoyo al gobierno de Eisenkot"
     },
     {
       "cuando": "13 dic",
