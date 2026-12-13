@@ -1,0 +1,22 @@
+{
+  "titulo": "OpenAI lanza GPT-6.3 Astra, su nuevo modelo insignia, y triplica los límites de uso",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-12T18:43",
+  "resumen": "El modelo llega a ChatGPT y Codex para usuarios Plus, Pro, Business, Edu y Enterprise y a la API, con el mismo precio que GPT-6.2 Astra y un 25 % más de velocidad. OpenAI dice que mejora en programación, diseño visual y trabajo profesional, y que sustituye a modelos especializados como Codex y Sora. Sam Altman reconoció que «había cosas» que a los usuarios no les gustaron de la versión 6.2.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Fortune",
+      "enlace": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+    },
+    {
+      "medio": "La Jornada",
+      "enlace": "https://www.jornada.com.mx/2026/12/12/economia/015n2eco?partner=rss"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
