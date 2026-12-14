@@ -1,15 +1,15 @@
 {
-  "fecha": "Domingo 13 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Lunes 14 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "ciudad": "CDMX",
   "temp": 11,
-  "mercados_nota": "Temperatura: sin lectura en tiempo real; se conserva la mínima pronosticada para el 13 dic (11 °C; máxima 20 °C, El Informador). Dólar/peso: domingo 13 dic, sin cambio respecto al sábado (El Mañana). Bitcoin: 13 dic, 23:01 UTC (DiarioBitcoin). Mercados: cierres del viernes 11 dic; sin sesión el fin de semana. Dow Jones, S&P 500 y Nasdaq: cierre del 11 dic (El Tiempo Latino / Portfolio Terminal). Brent y oro: cierre del 11 dic (FM Luzu). Kospi: cierre del 11 dic (Seoul Economic Daily). S&P/BMV IPC: cierre del 10 dic (Investing.com). Nikkei: cierre del 10 dic (AP). Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic (EFE).",
+  "mercados_nota": "Temperatura: sin lectura en tiempo real; se usa la mínima pronosticada por el SMN para el 14 dic (10 a 12 °C; máxima 22 a 24 °C, vía Infobae). Dólar/peso: apertura del 14 dic (Dow Jones, vía Infobae). Brent, oro y Nikkei: 14 dic, mañana europea (Euronews). Dow Jones, S&P 500 y Nasdaq: cierre del 11 dic; los futuros subían 0.6-0.7 % el 14 dic. Bitcoin: 13 dic, 23:01 UTC (DiarioBitcoin). Kospi: cierre del 11 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.82",
-      "cambio": "0.00%",
-      "nivel": "igual"
+      "valor": "19.95",
+      "cambio": "+0.58%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
@@ -31,9 +31,9 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "84.40 USD",
-      "cambio": "-5.74%",
-      "nivel": "baja"
+      "valor": "85.48 USD",
+      "cambio": "+0.84%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -43,8 +43,8 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "59,814",
-      "cambio": "+0.77%",
+      "valor": "58,684",
+      "cambio": "+1.90%",
       "nivel": "sube"
     },
     {
@@ -67,9 +67,9 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,719 USD",
-      "cambio": "+0.97%",
-      "nivel": "sube"
+      "valor": "3,706 USD",
+      "cambio": "-0.60%",
+      "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
@@ -80,16 +80,16 @@
   ],
   "agenda": [
     {
-      "cuando": "Hoy, 20:07",
-      "texto": "Vuelta de la final del Apertura 2026: Chivas vs. Cruz Azul en el Akron; la Máquina ganó 2-1 la ida"
+      "cuando": "Hoy y mañana",
+      "texto": "Cumbre del G20 en Doral, Miami: crecimiento e IA el lunes, energía el martes; cena Trump-Xi"
     },
     {
-      "cuando": "14 dic",
-      "texto": "Cancilleres de la UE prevén adoptar el paquete 22 de sanciones contra Rusia; Sánchez y Feijóo se reúnen en la Moncloa"
+      "cuando": "Hoy, 10:30",
+      "texto": "Christine Lagarde presenta en Fráncfort los diseños de los nuevos billetes de euro"
     },
     {
-      "cuando": "14-15 dic",
-      "texto": "Cumbre del G20 en Miami con Xi, Sheinbaum, Lula y Carney; Putin por videoconferencia, cena Trump-Xi el martes"
+      "cuando": "Hoy-18 dic",
+      "texto": "Foro de Gobernanza de Internet de la ONU en Nairobi, centrado en la inteligencia artificial"
     },
     {
       "cuando": "15-16 dic",

@@ -1,0 +1,18 @@
+{
+  "titulo": "Amnistía Internacional vincula a empresas de EE.UU. y Reino Unido con la cadena de suministro del espía Predator",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-14T06:12",
+  "resumen": "La organización señala a la estadounidense Kryptos Logic como proveedora clave de vulnerabilidades de día cero para Intellexa, fabricante de Predator, incluso después de que Washington la incluyera en su lista negra en 2023. También acusa a la británica Claritas de ofrecer en 2024 un exploit contra usuarios de Snapchat. Según Amnistía, esas herramientas se usaron contra periodistas y opositores en Grecia, Egipto y Angola; ambas empresas niegan haber suministrado a sabiendas.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Amnistía Internacional",
+      "enlace": "https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
