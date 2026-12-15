@@ -1,13 +1,13 @@
 {
-  "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "18:30 h",
+  "fecha": "Martes 15 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "ciudad": "CDMX",
-  "temp": 11,
-  "mercados_nota": "Temperatura: sin lectura en tiempo real; se mantiene la mínima pronosticada por el SMN para el 14 dic (10 a 12 °C; máxima 22 a 24 °C, vía Infobae). Dólar/peso: cierre del 14 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 14 dic. Brent: 14 dic, 13:59 h de Londres (Invezz). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). Nikkei: 14 dic (Euronews). Kospi: cierre del 11 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "temp": 9,
+  "mercados_nota": "Temperatura: sin lectura en tiempo real; se usa la mínima pronosticada para el 15 dic (8.9 °C; máxima 23.9 °C, vía Infobae). Dólar/peso: apertura del 15 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 14 dic. Brent: 15 dic, primeras horas (Valora Analitik). Nikkei y Kospi: cierre del 15 dic (AP). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.82",
+      "valor": "19.80",
       "cambio": "-0.06%",
       "nivel": "baja"
     },
@@ -31,9 +31,9 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "85.47 USD",
-      "cambio": "+0.83%",
-      "nivel": "sube"
+      "valor": "84.09 USD",
+      "cambio": "-0.81%",
+      "nivel": "baja"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -43,14 +43,14 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "58,684",
-      "cambio": "+1.90%",
-      "nivel": "sube"
+      "valor": "58,198",
+      "cambio": "-0.80%",
+      "nivel": "baja"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,064",
-      "cambio": "-5.36%",
+      "valor": "5,010",
+      "cambio": "-2.40%",
       "nivel": "baja"
     },
     {
@@ -80,24 +80,24 @@
   ],
   "agenda": [
     {
-      "cuando": "Mañana",
-      "texto": "Segundo día del G20 en Doral, Miami: sesión de energía, cena Trump-Xi y trilateral Lula-Sheinbaum-Carney"
+      "cuando": "Hoy",
+      "texto": "Cierra el G20 en Doral con sesiones de energía e innovación, rueda de prensa de Trump y cena Trump-Xi; la presidencia pasa al Reino Unido"
     },
     {
       "cuando": "15-16 dic",
-      "texto": "Canje de unos 3,400 prisioneros entre Rusia y Ucrania (cerca de 1,700 por bando)"
+      "texto": "Canje de 3,404 prisioneros entre Rusia y Ucrania en Gómel, Bielorrusia (1,702 por bando)"
     },
     {
       "cuando": "16 dic",
       "texto": "El Consejo de Seguridad de la ONU vuelve a votar las candidaturas para suceder a Guterres"
     },
     {
-      "cuando": "Hasta 18 dic",
-      "texto": "Foro de Gobernanza de Internet de la ONU en Nairobi, centrado en la inteligencia artificial"
+      "cuando": "17 dic",
+      "texto": "Banco de México anuncia su última decisión de tasas de 2026"
     },
     {
       "cuando": "24-26 dic",
-      "texto": "Tregua navideña entre Rusia y Ucrania anunciada por Trump; siguen otras el 31 dic-2 ene y el 6-8 ene"
+      "texto": "Tregua navideña entre Rusia y Ucrania; siguen otras el 31 dic-2 ene y el 6-8 ene"
     }
   ]
 }
