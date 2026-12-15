@@ -1,38 +1,38 @@
 {
   "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:30 h",
   "ciudad": "CDMX",
   "temp": 11,
-  "mercados_nota": "Temperatura: sin lectura en tiempo real; se usa la mínima pronosticada por el SMN para el 14 dic (10 a 12 °C; máxima 22 a 24 °C, vía Infobae). Dólar/peso: apertura del 14 dic (Dow Jones, vía Infobae). Brent, oro y Nikkei: 14 dic, mañana europea (Euronews). Dow Jones, S&P 500 y Nasdaq: cierre del 11 dic; los futuros subían 0.6-0.7 % el 14 dic. Bitcoin: 13 dic, 23:01 UTC (DiarioBitcoin). Kospi: cierre del 11 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "mercados_nota": "Temperatura: sin lectura en tiempo real; se mantiene la mínima pronosticada por el SMN para el 14 dic (10 a 12 °C; máxima 22 a 24 °C, vía Infobae). Dólar/peso: cierre del 14 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 14 dic. Brent: 14 dic, 13:59 h de Londres (Invezz). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). Nikkei: 14 dic (Euronews). Kospi: cierre del 11 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.95",
-      "cambio": "+0.58%",
-      "nivel": "sube"
+      "valor": "19.82",
+      "cambio": "-0.06%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "48,994",
-      "cambio": "-0.31%",
+      "valor": "48,500",
+      "cambio": "-1.01%",
       "nivel": "baja"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,066",
-      "cambio": "+0.28%",
-      "nivel": "sube"
+      "valor": "6,985",
+      "cambio": "-1.15%",
+      "nivel": "baja"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "23,588",
-      "cambio": "+1.09%",
-      "nivel": "sube"
+      "valor": "23,309",
+      "cambio": "-1.18%",
+      "nivel": "baja"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "85.48 USD",
-      "cambio": "+0.84%",
+      "valor": "85.47 USD",
+      "cambio": "+0.83%",
       "nivel": "sube"
     },
     {
@@ -67,37 +67,37 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,706 USD",
-      "cambio": "-0.60%",
+      "valor": "3,681 USD",
+      "cambio": "-1.53%",
       "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "47,811 USD",
-      "cambio": "-0.49%",
+      "valor": "46,789 USD",
+      "cambio": "-2.35%",
       "nivel": "baja"
     }
   ],
   "agenda": [
     {
-      "cuando": "Hoy y mañana",
-      "texto": "Cumbre del G20 en Doral, Miami: crecimiento e IA el lunes, energía el martes; cena Trump-Xi"
-    },
-    {
-      "cuando": "Hoy, 10:30",
-      "texto": "Christine Lagarde presenta en Fráncfort los diseños de los nuevos billetes de euro"
-    },
-    {
-      "cuando": "Hoy-18 dic",
-      "texto": "Foro de Gobernanza de Internet de la ONU en Nairobi, centrado en la inteligencia artificial"
+      "cuando": "Mañana",
+      "texto": "Segundo día del G20 en Doral, Miami: sesión de energía, cena Trump-Xi y trilateral Lula-Sheinbaum-Carney"
     },
     {
       "cuando": "15-16 dic",
-      "texto": "Canje de 3,404 prisioneros entre Rusia y Ucrania propuesto por Putin"
+      "texto": "Canje de unos 3,400 prisioneros entre Rusia y Ucrania (cerca de 1,700 por bando)"
     },
     {
-      "cuando": "31 dic",
-      "texto": "Inicia la tregua de Año Nuevo entre Rusia y Ucrania anunciada por Trump (hasta el 2 de enero)"
+      "cuando": "16 dic",
+      "texto": "El Consejo de Seguridad de la ONU vuelve a votar las candidaturas para suceder a Guterres"
+    },
+    {
+      "cuando": "Hasta 18 dic",
+      "texto": "Foro de Gobernanza de Internet de la ONU en Nairobi, centrado en la inteligencia artificial"
+    },
+    {
+      "cuando": "24-26 dic",
+      "texto": "Tregua navideña entre Rusia y Ucrania anunciada por Trump; siguen otras el 31 dic-2 ene y el 6-8 ene"
     }
   ]
 }
