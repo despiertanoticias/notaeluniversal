@@ -1,0 +1,22 @@
+{
+  "titulo": "OpenAI lanza Skydive, una función de ChatGPT para manejar la computadora con la voz",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-15T18:36",
+  "resumen": "OpenAI presentó Skydive, una interfaz que permite controlar la computadora en tiempo real hablando o escribiendo instrucciones; en la demostración abrió correos, cambió citas y diseñó modelos 3D. La empresa asegura que es más de 10 veces más rápida que las funciones previas de uso de computadora de ChatGPT. Por ahora está disponible en la app de escritorio para macOS para usuarios Pro fuera del Espacio Económico Europeo, Reino Unido y Suiza, y para clientes Business Premium; la versión para Windows llegará después.",
+  "cuerpo": "",
+  "imagen_tema": "tech2",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Al Jazeera",
+      "enlace": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice"
+    },
+    {
+      "medio": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

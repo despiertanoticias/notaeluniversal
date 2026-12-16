@@ -1,38 +1,38 @@
 {
   "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: sin lectura en tiempo real; se usa la mínima pronosticada para el 15 dic (8.9 °C; máxima 23.9 °C, vía Infobae). Dólar/peso: apertura del 15 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 14 dic. Brent: 15 dic, primeras horas (Valora Analitik). Nikkei y Kospi: cierre del 15 dic (AP). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "mercados_nota": "Temperatura: sin lectura en tiempo real; se conserva el dato previo (mínima pronosticada para el 15 dic, vía Infobae). Dólar/peso: cierre del 15 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre preliminar del 15 dic (Infobae). Brent: cierre del 15 dic, 83.17 USD (Infobae); variación calculada contra 84.09. Nikkei y Kospi: cierre del 15 dic (AP). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.80",
-      "cambio": "-0.06%",
-      "nivel": "baja"
+      "valor": "19.89",
+      "cambio": "+0.43%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "48,500",
-      "cambio": "-1.01%",
+      "valor": "47,719",
+      "cambio": "-1.61%",
       "nivel": "baja"
     },
     {
       "nombre": "S&P 500",
-      "valor": "6,985",
-      "cambio": "-1.15%",
+      "valor": "6,894",
+      "cambio": "-1.30%",
       "nivel": "baja"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "23,309",
-      "cambio": "-1.18%",
+      "valor": "23,108",
+      "cambio": "-0.86%",
       "nivel": "baja"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "84.09 USD",
-      "cambio": "-0.81%",
+      "valor": "83.17 USD",
+      "cambio": "-1.09%",
       "nivel": "baja"
     },
     {
@@ -80,12 +80,8 @@
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Cierra el G20 en Doral con sesiones de energía e innovación, rueda de prensa de Trump y cena Trump-Xi; la presidencia pasa al Reino Unido"
-    },
-    {
-      "cuando": "15-16 dic",
-      "texto": "Canje de 3,404 prisioneros entre Rusia y Ucrania en Gómel, Bielorrusia (1,702 por bando)"
+      "cuando": "16 dic",
+      "texto": "Segunda fase del canje de prisioneros entre Rusia y Ucrania en Gómel, Bielorrusia, hasta completar 1,702 por bando"
     },
     {
       "cuando": "16 dic",
@@ -98,6 +94,10 @@
     {
       "cuando": "24-26 dic",
       "texto": "Tregua navideña entre Rusia y Ucrania; siguen otras el 31 dic-2 ene y el 6-8 ene"
+    },
+    {
+      "cuando": "21 ene",
+      "texto": "La Academia anuncia las nominaciones a los Óscar; la ceremonia será el 14 de marzo"
     }
   ]
 }
