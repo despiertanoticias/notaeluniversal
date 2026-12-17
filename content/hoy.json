@@ -1,15 +1,15 @@
 {
-  "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Jueves 17 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "ciudad": "CDMX",
-  "temp": 6,
-  "mercados_nota": "Temperatura: mínima pronosticada para el 16 dic (4 a 6 °C, UnoTV); sin lectura en tiempo real. Dólar/peso: cierre del 16 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500, Nasdaq y Brent: cierre del 16 dic (Infobae). Nikkei y Kospi: cierre del 16 dic (TradingKey). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "temp": 10,
+  "mercados_nota": "Temperatura: mínima pronosticada para el 17 dic (9 a 11 °C, SMN vía UnoTV); sin lectura en tiempo real. Dólar/peso: apertura del 17 dic (Dow Jones, vía Infobae). Brent: mañana del 17 dic (Euronews). Nikkei y Kospi: cierre del 17 dic (HK MoneyClub). Dow Jones, S&P 500 y Nasdaq: cierre del 16 dic (Infobae). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.99",
-      "cambio": "+0.46%",
-      "nivel": "sube"
+      "valor": "19.88",
+      "cambio": "-0.58%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
@@ -31,8 +31,8 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "86.18 USD",
-      "cambio": "+3.6%",
+      "valor": "87.79 USD",
+      "cambio": "+1.9%",
       "nivel": "sube"
     },
     {
@@ -43,14 +43,14 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "58,033",
-      "cambio": "-0.28%",
-      "nivel": "baja"
+      "valor": "59,766",
+      "cambio": "+2.99%",
+      "nivel": "sube"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,040",
-      "cambio": "+0.59%",
+      "valor": "5,153",
+      "cambio": "+2.25%",
       "nivel": "sube"
     },
     {
@@ -80,24 +80,24 @@
   ],
   "agenda": [
     {
-      "cuando": "17 dic",
-      "texto": "Banco de México y Banco de Inglaterra anuncian su decisión de tasas"
+      "cuando": "Hoy",
+      "texto": "Banxico, el BCE y el Banco de Inglaterra anuncian su decisión de tasas"
     },
     {
-      "cuando": "17 dic",
-      "texto": "El Senado de Filipinas vota el veredicto del juicio político contra la vicepresidenta Sara Duterte"
+      "cuando": "Hoy",
+      "texto": "La Cámara de Representantes de EE.UU. vota si anula el veto de Trump a la ley de los archivos Epstein"
     },
     {
-      "cuando": "17 dic",
-      "texto": "El director de la OMS, Tedros Adhanom, viaja a la RD del Congo por el brote de ébola"
+      "cuando": "Hoy",
+      "texto": "El Consejo de Seguridad de la ONU vota renovar las misiones de paz en el Golán, la RD del Congo y Somalia"
+    },
+    {
+      "cuando": "18 dic",
+      "texto": "El Banco de Japón concluye su reunión de dos días y anuncia su decisión de tasas"
     },
     {
       "cuando": "24-26 dic",
       "texto": "Tregua navideña entre Rusia y Ucrania; siguen otras el 31 dic-2 ene y el 6-8 ene"
-    },
-    {
-      "cuando": "31 dic",
-      "texto": "Vence el mandato de António Guterres en la ONU; el Consejo de Seguridad aún no elige sucesor"
     }
   ]
 }
