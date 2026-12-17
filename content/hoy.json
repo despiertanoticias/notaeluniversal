@@ -1,38 +1,38 @@
 {
   "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
   "temp": 6,
-  "mercados_nota": "Temperatura: mínima pronosticada para el 16 dic (4 a 6 °C, UnoTV); sin lectura en tiempo real. Dólar/peso: apertura del 16 dic, 07:16 h ET (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre preliminar del 15 dic (Infobae). Brent: futuros del 16 dic, 4:30 h de Argentina (Reuters, vía Diario Neuquino), contra cierre de 83.17. Nikkei y Kospi: cierre del 16 dic (TradingKey). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "mercados_nota": "Temperatura: mínima pronosticada para el 16 dic (4 a 6 °C, UnoTV); sin lectura en tiempo real. Dólar/peso: cierre del 16 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500, Nasdaq y Brent: cierre del 16 dic (Infobae). Nikkei y Kospi: cierre del 16 dic (TradingKey). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.89",
-      "cambio": "-0.03%",
-      "nivel": "baja"
+      "valor": "19.99",
+      "cambio": "+0.46%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "47,719",
-      "cambio": "-1.61%",
-      "nivel": "baja"
+      "valor": "47,916",
+      "cambio": "+0.43%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "6,894",
-      "cambio": "-1.30%",
-      "nivel": "baja"
+      "valor": "6,974",
+      "cambio": "+1.17%",
+      "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "23,108",
-      "cambio": "-0.86%",
-      "nivel": "baja"
+      "valor": "23,449",
+      "cambio": "+1.5%",
+      "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "83.83 USD",
-      "cambio": "+0.79%",
+      "valor": "86.18 USD",
+      "cambio": "+3.6%",
       "nivel": "sube"
     },
     {
@@ -80,14 +80,6 @@
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Cumbre de líderes de la UE en Bruselas sobre Ucrania y firma del acuerdo de libre comercio UE-India con Narendra Modi"
-    },
-    {
-      "cuando": "Hoy",
-      "texto": "El Consejo de Seguridad de la ONU sigue debatiendo la sucesión de Guterres, cuyo mandato vence el 31 de diciembre"
-    },
-    {
       "cuando": "17 dic",
       "texto": "Banco de México y Banco de Inglaterra anuncian su decisión de tasas"
     },
@@ -96,8 +88,16 @@
       "texto": "El Senado de Filipinas vota el veredicto del juicio político contra la vicepresidenta Sara Duterte"
     },
     {
+      "cuando": "17 dic",
+      "texto": "El director de la OMS, Tedros Adhanom, viaja a la RD del Congo por el brote de ébola"
+    },
+    {
       "cuando": "24-26 dic",
       "texto": "Tregua navideña entre Rusia y Ucrania; siguen otras el 31 dic-2 ene y el 6-8 ene"
+    },
+    {
+      "cuando": "31 dic",
+      "texto": "Vence el mandato de António Guterres en la ONU; el Consejo de Seguridad aún no elige sucesor"
     }
   ]
 }
