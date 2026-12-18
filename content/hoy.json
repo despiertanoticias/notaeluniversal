@@ -1,14 +1,14 @@
 {
-  "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "18:30 h",
+  "fecha": "Viernes 18 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "ciudad": "CDMX",
-  "temp": 10,
-  "mercados_nota": "Temperatura: mínima pronosticada para el 17 dic (9 a 11 °C, SMN vía UnoTV); sin lectura en tiempo real. Dólar/peso: cierre del 17 dic (Dow Jones, vía Infobae). Brent: 17 dic, 15:16 h ET (EFE). Dow Jones, S&P 500 y Nasdaq: cierre del 17 dic (The Objective). Nikkei y Kospi: cierre del 17 dic (HK MoneyClub). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "temp": 8,
+  "mercados_nota": "Temperatura: mínima pronosticada para el 18 dic (7.8 °C, vía Infobae); sin lectura en tiempo real. Dólar/peso: apertura del 18 dic, 7:16 h ET (Dow Jones, vía Infobae). Brent: 18 dic, apertura europea (Diario Neuquino). Nikkei: cierre del 18 dic (Ad-hoc News). Bitcoin: 18 dic, 4:04 UTC (CryptoTicker). Dow Jones, S&P 500 y Nasdaq: cierre del 17 dic (The Objective). Kospi: cierre del 17 dic. Oro: 14 dic, 6:00 h ET (Yahoo Finance). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.93",
-      "cambio": "-0.33%",
+      "valor": "19.92",
+      "cambio": "-0.06%",
       "nivel": "baja"
     },
     {
@@ -31,9 +31,9 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.66 USD",
-      "cambio": "+4.0%",
-      "nivel": "sube"
+      "valor": "89.23 USD",
+      "cambio": "-0.48%",
+      "nivel": "baja"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -43,8 +43,8 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "59,766",
-      "cambio": "+2.99%",
+      "valor": "60,482",
+      "cambio": "+1.20%",
       "nivel": "sube"
     },
     {
@@ -73,31 +73,31 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "46,789 USD",
-      "cambio": "-2.35%",
+      "valor": "44,701 USD",
+      "cambio": "-0.6%",
       "nivel": "baja"
     }
   ],
   "agenda": [
     {
-      "cuando": "Pendiente",
-      "texto": "El Senado de EE.UU. debe votar si anula el veto de Trump a la ley de los archivos Epstein"
+      "cuando": "Hoy",
+      "texto": "Una jueza federal de Nueva York dicta sentencia a Luigi Mangione por el asesinato del director de UnitedHealthcare"
     },
     {
-      "cuando": "18 dic",
-      "texto": "El Banco de Japón concluye su reunión de dos días y anuncia su decisión de tasas"
+      "cuando": "Hoy",
+      "texto": "Última sesión mensual del Consejo de Seguridad de la ONU; sigue pendiente el sucesor de Guterres, cuyo mandato vence el 31 dic"
     },
     {
       "cuando": "24-26 dic",
       "texto": "Tregua navideña entre Rusia y Ucrania; siguen otras el 31 dic-2 ene y el 6-8 ene"
     },
     {
-      "cuando": "4 feb",
-      "texto": "Primera reunión de política monetaria del BCE en 2027"
+      "cuando": "22 ene",
+      "texto": "Próxima decisión de tasas del Banco de Japón, tras subir al 1.5 %"
     },
     {
-      "cuando": "14 jun",
-      "texto": "Fecha prevista del juicio contra Nicolás Maduro y Cilia Flores en Nueva York"
+      "cuando": "4 feb",
+      "texto": "Primera reunión de política monetaria del BCE en 2027"
     }
   ]
 }
