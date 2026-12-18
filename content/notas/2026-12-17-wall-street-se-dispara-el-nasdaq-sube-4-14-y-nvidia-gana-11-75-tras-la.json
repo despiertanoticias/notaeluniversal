@@ -1,0 +1,22 @@
+{
+  "titulo": "Wall Street se dispara: el Nasdaq sube 4.14 % y Nvidia gana 11.75 % tras la comparecencia de Lutnick",
+  "seccion": "economia",
+  "fecha": "2026-12-17T18:45",
+  "resumen": "Los índices de Nueva York cerraron con fuertes alzas este jueves: el Nasdaq ganó 4.14 % hasta 24,420 puntos, el S&P 500 subió 3.19 % a 7,197 y el Dow Jones avanzó 2.21 % a 48,974. Nvidia se disparó 11.75 %, a 137.77 dólares, después de que el secretario de Comercio defendiera ante el Senado a su director, Jensen Huang, y de un reporte de Bloomberg según el cual Anthropic negocia unos 17,000 millones de dólares para comprar chips de la empresa. AMD subió 11.6 %.",
+  "cuerpo": "",
+  "imagen_tema": "wallstreet",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "The Objective",
+      "enlace": "https://theobjective.com/economia/2026-12-17/wall-street-cierra-verde-nasdaq-nvidia/"
+    },
+    {
+      "medio": "El Tiempo Latino",
+      "enlace": "https://eltiempolatino.com/2026/12/17/mercados/nvidia-sube-12-y-desata-el-gran-rally-nasdaq-vuela-4-1-s-p-500-gana-3-2-y-dow-jones-suma-mas-de-1-050-puntos/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

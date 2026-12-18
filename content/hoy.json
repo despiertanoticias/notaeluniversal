@@ -1,38 +1,38 @@
 {
   "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:30 h",
   "ciudad": "CDMX",
   "temp": 10,
-  "mercados_nota": "Temperatura: mínima pronosticada para el 17 dic (9 a 11 °C, SMN vía UnoTV); sin lectura en tiempo real. Dólar/peso: apertura del 17 dic (Dow Jones, vía Infobae). Brent: mañana del 17 dic (Euronews). Nikkei y Kospi: cierre del 17 dic (HK MoneyClub). Dow Jones, S&P 500 y Nasdaq: cierre del 16 dic (Infobae). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "mercados_nota": "Temperatura: mínima pronosticada para el 17 dic (9 a 11 °C, SMN vía UnoTV); sin lectura en tiempo real. Dólar/peso: cierre del 17 dic (Dow Jones, vía Infobae). Brent: 17 dic, 15:16 h ET (EFE). Dow Jones, S&P 500 y Nasdaq: cierre del 17 dic (The Objective). Nikkei y Kospi: cierre del 17 dic (HK MoneyClub). Oro: 14 dic, 6:00 h ET (Yahoo Finance). Bitcoin: 14 dic, 14:26 UTC (FinanceFeeds). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.88",
-      "cambio": "-0.58%",
+      "valor": "19.93",
+      "cambio": "-0.33%",
       "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "47,916",
-      "cambio": "+0.43%",
+      "valor": "48,974",
+      "cambio": "+2.21%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "6,974",
-      "cambio": "+1.17%",
+      "valor": "7,197",
+      "cambio": "+3.19%",
       "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "23,449",
-      "cambio": "+1.5%",
+      "valor": "24,420",
+      "cambio": "+4.14%",
       "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "87.79 USD",
-      "cambio": "+1.9%",
+      "valor": "89.66 USD",
+      "cambio": "+4.0%",
       "nivel": "sube"
     },
     {
@@ -80,16 +80,8 @@
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Banxico, el BCE y el Banco de Inglaterra anuncian su decisión de tasas"
-    },
-    {
-      "cuando": "Hoy",
-      "texto": "La Cámara de Representantes de EE.UU. vota si anula el veto de Trump a la ley de los archivos Epstein"
-    },
-    {
-      "cuando": "Hoy",
-      "texto": "El Consejo de Seguridad de la ONU vota renovar las misiones de paz en el Golán, la RD del Congo y Somalia"
+      "cuando": "Pendiente",
+      "texto": "El Senado de EE.UU. debe votar si anula el veto de Trump a la ley de los archivos Epstein"
     },
     {
       "cuando": "18 dic",
@@ -98,6 +90,14 @@
     {
       "cuando": "24-26 dic",
       "texto": "Tregua navideña entre Rusia y Ucrania; siguen otras el 31 dic-2 ene y el 6-8 ene"
+    },
+    {
+      "cuando": "4 feb",
+      "texto": "Primera reunión de política monetaria del BCE en 2027"
+    },
+    {
+      "cuando": "14 jun",
+      "texto": "Fecha prevista del juicio contra Nicolás Maduro y Cilia Flores en Nueva York"
     }
   ]
 }
