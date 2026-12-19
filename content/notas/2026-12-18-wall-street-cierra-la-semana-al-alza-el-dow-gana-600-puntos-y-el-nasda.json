@@ -1,0 +1,22 @@
+{
+  "titulo": "Wall Street cierra la semana al alza: el Dow gana 600 puntos y el Nasdaq sube 1.92 % pese a la caída de Micron",
+  "seccion": "economia",
+  "fecha": "2026-12-18T18:42",
+  "resumen": "El Dow Jones terminó en 49,574.63 puntos (+1.23 %), el S&P 500 en 7,301.33 (+1.46 %) y el Nasdaq en 24,888.18 (+1.92 %), con lo que encadenaron tres sesiones de rebote. Micron cayó alrededor de 6.2 % pese a sus ingresos récord, y Nike retrocedió tras quedar por debajo de las ventas esperadas, mientras que Microsoft ganó cerca de 3 %. El WTI bajó 0.32 %, a 81.25 dólares, y el oro cedió 1.74 %, a 3,669 dólares la onza.",
+  "cuerpo": "",
+  "imagen_tema": "wallstreet",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Tiempo Latino",
+      "enlace": "https://eltiempolatino.com/2026/12/18/mercados/dow-jones-gana-600-puntos-y-s-p-500-1-5-y-nasdaq-1-9-cierran-una-semana-de-rebote-pese-al-tropiezo-de-micron/"
+    },
+    {
+      "medio": "El Comercio",
+      "enlace": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-y-anthropic-supera-los-2-billones-de-dolares-en-capitalizacion-l-mercados-l-wall-street-l-ultimas-noticia"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

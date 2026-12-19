@@ -1,39 +1,39 @@
 {
   "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
-  "temp": 8,
-  "mercados_nota": "Temperatura: mínima pronosticada para el 18 dic (7.8 °C, vía Infobae); sin lectura en tiempo real. Dólar/peso: apertura del 18 dic, 7:16 h ET (Dow Jones, vía Infobae). Brent: 18 dic, apertura europea (Diario Neuquino). Nikkei: cierre del 18 dic (Ad-hoc News). Bitcoin: 18 dic, 4:04 UTC (CryptoTicker). Dow Jones, S&P 500 y Nasdaq: cierre del 17 dic (The Objective). Kospi: cierre del 17 dic. Oro: 14 dic, 6:00 h ET (Yahoo Finance). S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "temp": 24,
+  "mercados_nota": "Temperatura: máxima pronosticada para el 18 dic (23-25 °C, vía UnoTV); sin lectura en tiempo real. Dólar/peso: cierre del 18 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: cierre del 18 dic (El Periódico de la Energía). Oro y bitcoin: 18 dic por la tarde (El Comercio); sin variación diaria de bitcoin en la fuente, se compara con la lectura anterior del sitio. Nikkei: cierre del 18 dic. Kospi: cierre del 17 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.92",
-      "cambio": "-0.06%",
-      "nivel": "baja"
+      "valor": "20.14",
+      "cambio": "+1.05%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "48,974",
-      "cambio": "+2.21%",
+      "valor": "49,575",
+      "cambio": "+1.23%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,197",
-      "cambio": "+3.19%",
+      "valor": "7,301",
+      "cambio": "+1.46%",
       "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,420",
-      "cambio": "+4.14%",
+      "valor": "24,888",
+      "cambio": "+1.92%",
       "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.23 USD",
-      "cambio": "-0.48%",
-      "nivel": "baja"
+      "valor": "90.02 USD",
+      "cambio": "+0.40%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -67,37 +67,37 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,681 USD",
-      "cambio": "-1.53%",
+      "valor": "3,669 USD",
+      "cambio": "-1.74%",
       "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "44,701 USD",
-      "cambio": "-0.6%",
-      "nivel": "baja"
+      "valor": "45,565 USD",
+      "cambio": "+1.9%",
+      "nivel": "sube"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Una jueza federal de Nueva York dicta sentencia a Luigi Mangione por el asesinato del director de UnitedHealthcare"
-    },
-    {
-      "cuando": "Hoy",
-      "texto": "Última sesión mensual del Consejo de Seguridad de la ONU; sigue pendiente el sucesor de Guterres, cuyo mandato vence el 31 dic"
+      "texto": "Rayadas y América juegan en Monterrey la ida de la final del Apertura 2026 de la Liga MX Femenil (20:00 h)"
     },
     {
       "cuando": "24-26 dic",
       "texto": "Tregua navideña entre Rusia y Ucrania; siguen otras el 31 dic-2 ene y el 6-8 ene"
     },
     {
+      "cuando": "31 dic",
+      "texto": "Vence el mandato de António Guterres en la ONU; arranca la retirada gradual de la FINUL en Líbano"
+    },
+    {
       "cuando": "22 ene",
       "texto": "Próxima decisión de tasas del Banco de Japón, tras subir al 1.5 %"
     },
     {
-      "cuando": "4 feb",
-      "texto": "Primera reunión de política monetaria del BCE en 2027"
+      "cuando": "9 feb",
+      "texto": "Inicia en Nueva York el juicio estatal contra Luigi Mangione por homicidio"
     }
   ]
 }
