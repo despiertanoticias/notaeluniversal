@@ -1,9 +1,9 @@
 {
-  "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Sábado 19 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "ciudad": "CDMX",
-  "temp": 24,
-  "mercados_nota": "Temperatura: máxima pronosticada para el 18 dic (23-25 °C, vía UnoTV); sin lectura en tiempo real. Dólar/peso: cierre del 18 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: cierre del 18 dic (El Periódico de la Energía). Oro y bitcoin: 18 dic por la tarde (El Comercio); sin variación diaria de bitcoin en la fuente, se compara con la lectura anterior del sitio. Nikkei: cierre del 18 dic. Kospi: cierre del 17 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "temp": 23,
+  "mercados_nota": "Temperatura: máxima pronosticada por el SMN para el 19 dic (22-24 °C, mínima 8-10 °C, vía UnoTV); sin lectura en tiempo real. Mercados cerrados en fin de semana: se mantienen los últimos cierres. Dólar/peso: cierre del 18 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: cierre del 18 dic (El Periódico de la Energía). Oro y bitcoin: 18 dic por la tarde (El Comercio); sin variación diaria de bitcoin en la fuente, se compara con la lectura anterior del sitio. Nikkei: cierre del 18 dic. Kospi: cierre del 17 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -81,7 +81,15 @@
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Rayadas y América juegan en Monterrey la ida de la final del Apertura 2026 de la Liga MX Femenil (20:00 h)"
+      "texto": "Madres buscadoras, el EZLN y la CNTE marchan en Coyoacán, CDMX, por las personas desaparecidas (16:00 h)"
+    },
+    {
+      "cuando": "20 dic",
+      "texto": "Partido de despedida de Carlos Tévez en La Bombonera, con Messi entre los invitados"
+    },
+    {
+      "cuando": "21 dic",
+      "texto": "Anthropic se incorpora al índice Nasdaq-100"
     },
     {
       "cuando": "24-26 dic",
@@ -90,14 +98,6 @@
     {
       "cuando": "31 dic",
       "texto": "Vence el mandato de António Guterres en la ONU; arranca la retirada gradual de la FINUL en Líbano"
-    },
-    {
-      "cuando": "22 ene",
-      "texto": "Próxima decisión de tasas del Banco de Japón, tras subir al 1.5 %"
-    },
-    {
-      "cuando": "9 feb",
-      "texto": "Inicia en Nueva York el juicio estatal contra Luigi Mangione por homicidio"
     }
   ]
 }
