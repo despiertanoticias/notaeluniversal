@@ -1,9 +1,9 @@
 {
-  "fecha": "Sábado 19 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Domingo 20 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "ciudad": "CDMX",
-  "temp": 23,
-  "mercados_nota": "Temperatura: se mantiene la máxima pronosticada por el SMN para el 19 dic (22-24 °C, vía UnoTV); no se encontró lectura en tiempo real en la actualización de la tarde. Mercados cerrados en fin de semana: se mantienen los últimos cierres. Dólar/peso: cierre del 18 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: cierre del 18 dic (El Periódico de la Energía). Oro y bitcoin: 18 dic por la tarde (El Comercio); sin variación diaria de bitcoin en la fuente, se compara con la lectura anterior del sitio. Nikkei: cierre del 18 dic. Kospi: cierre del 17 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "temp": 10,
+  "mercados_nota": "Temperatura: mínima pronosticada por el SMN para la CDMX el 20 dic (9-11 °C; máxima de 22-24 °C), vía TV Azteca; no se encontró lectura en tiempo real. Mercados cerrados en fin de semana: se mantienen los últimos cierres. Dólar/peso: cierre del 18 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: cierre del 18 dic (El Periódico de la Energía). Oro y bitcoin: 18 dic por la tarde (El Comercio). Nikkei: cierre del 18 dic. Kospi: cierre del 17 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -80,24 +80,24 @@
   ],
   "agenda": [
     {
-      "cuando": "20 dic",
-      "texto": "Partido de despedida de Carlos Tévez en La Bombonera, con Messi entre los invitados; el Arsenal, líder de la Premier, recibe al Manchester United"
+      "cuando": "Hoy",
+      "texto": "Vuelo 16 de Starship desde Texas (ventana desde las 15:00 h CDMX); despedida de Carlos Tévez en La Bombonera con Messi; Arsenal-Manchester United en la Premier"
     },
     {
       "cuando": "21 dic",
-      "texto": "Anthropic se incorpora al índice Nasdaq-100"
+      "texto": "Anthropic se incorpora al índice Nasdaq-100; último Consejo de Ministros previsible de Pedro Sánchez en España"
     },
     {
       "cuando": "22 dic",
-      "texto": "Trump recibe a Gadi Eisenkot en Mar-a-Lago; vuelta de la final de la Liga MX Femenil, América-Rayadas, en el Estadio Azteca (20:00 h)"
+      "texto": "Veredicto del juicio por la muerte de Maradona; Trump recibe a Gadi Eisenkot en Mar-a-Lago; vuelta de la final América-Rayadas de la Liga MX Femenil"
     },
     {
-      "cuando": "24-26 dic",
-      "texto": "Tregua navideña entre Rusia y Ucrania; siguen otras el 31 dic-2 ene y el 6-8 ene"
+      "cuando": "23 dic",
+      "texto": "Se constituyen las nuevas Cortes en España y arranca el proceso de investidura"
     },
     {
-      "cuando": "31 dic",
-      "texto": "Vence el mandato de António Guterres en la ONU; arranca la retirada gradual de la FINUL en Líbano"
+      "cuando": "24-25 dic",
+      "texto": "Primera de las tres treguas navideñas de dos días entre Rusia y Ucrania (siguen 31 dic-1 ene y 6-7 ene)"
     }
   ]
 }
