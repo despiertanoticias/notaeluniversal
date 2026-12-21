@@ -1,0 +1,26 @@
+{
+  "titulo": "El dólar abre en 20.01 pesos y las bolsas de Asia suben impulsadas por las tecnológicas",
+  "seccion": "economia",
+  "fecha": "2026-12-21T06:25",
+  "resumen": "El dólar abrió este lunes en torno a 20.01 pesos, 0.53 % menos que el cierre previo de 20.12, según datos de Dow Jones citados por Infobae. En Asia, el Nikkei de Tokio subió 1.6 %, a 61,438.76 puntos, y el Kospi de Seúl 2.7 %, a 5,290.34, tras la mejor racha de tres días en Wall Street desde abril de 2025. El Brent bajaba 0.3 %, a 89.75 dólares por barril. En EE.UU., los mercados cierran el viernes por Navidad.",
+  "cuerpo": "",
+  "imagen_tema": "dolar",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae México",
+      "enlace": "https://www.infobae.com/mexico/2026/12/21/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-21-de-diciembre/"
+    },
+    {
+      "medio": "AP vía KSAT",
+      "enlace": "https://ksat.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025"
+    },
+    {
+      "medio": "Bolsamanía",
+      "enlace": "https://www.bolsamania.com/noticias/mercados/wall-street-lunes-21-diciembre-2026-compras-lideradas-tecnologicas-restricciones-chips--24487809.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}

@@ -1,15 +1,15 @@
 {
-  "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Lunes 21 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "ciudad": "CDMX",
-  "temp": 20,
-  "mercados_nota": "Temperatura: lectura de Meteored a las 17:00 h del 20 dic. Mercados cerrados en fin de semana: se mantienen los últimos cierres. Dólar/peso: cierre del 18 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: cierre del 18 dic (El Periódico de la Energía). Oro: 18 dic por la tarde (El Comercio). Bitcoin: 20 dic, 05:50 GMT (Investing.com, vía euribor.com.es). Nikkei: cierre del 18 dic. Kospi: cierre del 17 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "temp": 13,
+  "mercados_nota": "Temperatura: lectura del SIMAT a las 05:00 h del 21 dic (vía Maya Comunicación). Dólar/peso: apertura del 21 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: 21 dic por la mañana (AP). Nikkei, Kospi y Taiex: cierre del 21 dic. S&P/BMV IPC: cierre del 18 dic (EFE). Oro: 21 dic por la mañana (Bolsamanía), con variación frente al dato anterior del sitio. Bitcoin: 21 dic, 00:00 GMT (euribor.com.es). Euro/peso: cierre del 8 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "20.14",
-      "cambio": "+1.05%",
-      "nivel": "sube"
+      "valor": "20.01",
+      "cambio": "-0.53%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
@@ -31,33 +31,33 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "90.02 USD",
-      "cambio": "+0.40%",
-      "nivel": "sube"
-    },
-    {
-      "nombre": "S&P/BMV IPC",
-      "valor": "69,441",
-      "cambio": "-2.28%",
+      "valor": "89.75 USD",
+      "cambio": "-0.30%",
       "nivel": "baja"
     },
     {
+      "nombre": "S&P/BMV IPC",
+      "valor": "69,837",
+      "cambio": "+2.40%",
+      "nivel": "sube"
+    },
+    {
       "nombre": "Nikkei 225",
-      "valor": "60,482",
-      "cambio": "+1.20%",
+      "valor": "61,439",
+      "cambio": "+1.58%",
       "nivel": "sube"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,153",
-      "cambio": "+2.25%",
+      "valor": "5,290",
+      "cambio": "+2.70%",
       "nivel": "sube"
     },
     {
       "nombre": "Taiex (Taiwán)",
-      "valor": "38,906",
-      "cambio": "-5.02%",
-      "nivel": "baja"
+      "valor": "39,521",
+      "cambio": "+2.82%",
+      "nivel": "sube"
     },
     {
       "nombre": "Euro / peso",
@@ -67,29 +67,29 @@
     },
     {
       "nombre": "Oro",
-      "valor": "3,669 USD",
-      "cambio": "-1.74%",
+      "valor": "3,663 USD",
+      "cambio": "-0.16%",
       "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "46,416 USD",
-      "cambio": "-1.36%",
+      "valor": "46,442 USD",
+      "cambio": "-1.22%",
       "nivel": "baja"
     }
   ],
   "agenda": [
     {
-      "cuando": "21 dic",
-      "texto": "Nuevo intento del vuelo 16 de Starship desde Texas (ventana desde las 15:00 h); Anthropic se incorpora al índice Nasdaq-100; último Consejo de Ministros previsible de Pedro Sánchez en España"
+      "cuando": "Hoy",
+      "texto": "El Consejo de Seguridad busca acordar un líder interino de la ONU; nuevo intento del vuelo 16 de Starship desde Texas (ventana desde las 15:00 h)"
     },
     {
       "cuando": "22 dic",
-      "texto": "Veredicto del juicio por la muerte de Maradona; Trump recibe a Gadi Eisenkot en Mar-a-Lago; vuelta de la final América-Rayadas de la Liga MX Femenil"
+      "texto": "Veredicto del juicio por la muerte de Maradona; Trump recibe a Gadi Eisenkot en Florida; mensaje de Milei en cadena nacional; vuelta de la final América-Rayadas de la Liga MX Femenil"
     },
     {
       "cuando": "23 dic",
-      "texto": "Se constituyen las nuevas Cortes en España y arranca el proceso de investidura"
+      "texto": "Se constituyen las nuevas Cortes en España; EE.UU. publica el dato final del PIB del tercer trimestre"
     },
     {
       "cuando": "24-25 dic",
