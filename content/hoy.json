@@ -1,9 +1,9 @@
 {
   "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
-  "temp": 10,
-  "mercados_nota": "Temperatura: mínima pronosticada por el SMN para la CDMX el 20 dic (9-11 °C; máxima de 22-24 °C), vía TV Azteca; no se encontró lectura en tiempo real. Mercados cerrados en fin de semana: se mantienen los últimos cierres. Dólar/peso: cierre del 18 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: cierre del 18 dic (El Periódico de la Energía). Oro y bitcoin: 18 dic por la tarde (El Comercio). Nikkei: cierre del 18 dic. Kospi: cierre del 17 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
+  "temp": 20,
+  "mercados_nota": "Temperatura: lectura de Meteored a las 17:00 h del 20 dic. Mercados cerrados en fin de semana: se mantienen los últimos cierres. Dólar/peso: cierre del 18 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: cierre del 18 dic (El Periódico de la Energía). Oro: 18 dic por la tarde (El Comercio). Bitcoin: 20 dic, 05:50 GMT (Investing.com, vía euribor.com.es). Nikkei: cierre del 18 dic. Kospi: cierre del 17 dic. S&P/BMV IPC: cierre del 10 dic. Euro/peso: cierre del 8 dic. Taiex: cierre del 7 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -73,19 +73,15 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "45,565 USD",
-      "cambio": "+1.9%",
-      "nivel": "sube"
+      "valor": "46,416 USD",
+      "cambio": "-1.36%",
+      "nivel": "baja"
     }
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Vuelo 16 de Starship desde Texas (ventana desde las 15:00 h CDMX); despedida de Carlos Tévez en La Bombonera con Messi; Arsenal-Manchester United en la Premier"
-    },
-    {
       "cuando": "21 dic",
-      "texto": "Anthropic se incorpora al índice Nasdaq-100; último Consejo de Ministros previsible de Pedro Sánchez en España"
+      "texto": "Nuevo intento del vuelo 16 de Starship desde Texas (ventana desde las 15:00 h); Anthropic se incorpora al índice Nasdaq-100; último Consejo de Ministros previsible de Pedro Sánchez en España"
     },
     {
       "cuando": "22 dic",
