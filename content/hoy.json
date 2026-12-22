@@ -1,15 +1,15 @@
 {
-  "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Martes 22 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "ciudad": "CDMX",
   "temp": 20,
-  "mercados_nota": "Temperatura: reporte de la SGIRPC a las 17:06 h del 21 dic (vía Maya Comunicación). Dólar/peso: cierre del 21 dic según Banxico (Expansión). Dow Jones, S&P 500, Nasdaq y Brent: cierre del 21 dic (AP vía Infobae). S&P/BMV IPC: calculado con la variación de -0.27 % del 21 dic (Expansión) sobre el cierre anterior. Nikkei, Kospi y Taiex: cierre del 21 dic. Oro y bitcoin: cierre diario del 21 dic (FXNX). Euro/peso: calculado con el EUR/USD del 21 dic (1.0696, FXNX) y el cierre del peso.",
+  "mercados_nota": "Temperatura: último reporte disponible, de la SGIRPC a las 17:06 h del 21 dic (vía Maya Comunicación). Dólar/peso: apertura del 22 dic según Dow Jones (Infobae). Dow Jones, S&P 500, Nasdaq y Brent: cierre del 21 dic (AP vía Infobae). S&P/BMV IPC: calculado con la variación de -0.27 % del 21 dic (Expansión). Nikkei y Kospi: cierre del 22 dic (Bolsamanía). Taiex: cierre del 21 dic. Oro y bitcoin: cierre diario del 21 dic (FXNX). Euro/peso: calculado con el EUR/USD del 21 dic (1.0696, FXNX) y el cierre del peso del 21 dic.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.93",
-      "cambio": "-1.00%",
-      "nivel": "baja"
+      "valor": "19.98",
+      "cambio": "+0.13%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
@@ -43,15 +43,15 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "61,439",
-      "cambio": "+1.58%",
-      "nivel": "sube"
+      "valor": "61,014",
+      "cambio": "-0.69%",
+      "nivel": "baja"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,290",
-      "cambio": "+2.70%",
-      "nivel": "sube"
+      "valor": "5,173",
+      "cambio": "-2.21%",
+      "nivel": "baja"
     },
     {
       "nombre": "Taiex (Taiwán)",
@@ -80,12 +80,12 @@
   ],
   "agenda": [
     {
-      "cuando": "22 dic",
-      "texto": "SpaceX intenta atrapar la nave Starship en la torre; veredicto del juicio por la muerte de Maradona; Trump recibe a Gadi Eisenkot en Florida; cumbre de la Unión Económica Euroasiática en San Petersburgo"
+      "cuando": "Hoy",
+      "texto": "Gadi Eisenkot se reúne con Trump en Mar-a-Lago; veredicto del juicio por la muerte de Maradona en San Isidro; la Asamblea General de la ONU debate el nombramiento interino de Catherine Pollard"
     },
     {
-      "cuando": "22 dic",
-      "texto": "Diputados de Argentina vota el Presupuesto 2027 (15:00) y Milei habla en cadena nacional (20:30); Irán cierra sus oficinas públicas para ahorrar gas"
+      "cuando": "Hoy",
+      "texto": "Cumbre de la Unión Económica Euroasiática; Diputados de Argentina vota el Presupuesto 2027 y Milei habla en cadena nacional; SpaceX intenta atrapar la nave Starship en la torre"
     },
     {
       "cuando": "23 dic",
@@ -93,7 +93,7 @@
     },
     {
       "cuando": "24-25 dic",
-      "texto": "Primera de las tres treguas navideñas de dos días entre Rusia y Ucrania (siguen 31 dic-1 ene y 6-7 ene)"
+      "texto": "Primera tregua navideña de dos días entre Rusia y Ucrania; el 25 se estrena la serie de «Harry Potter» en HBO Max; Sheikh Hasina anuncia su regreso a Bangladés entre el 25 y el 27"
     },
     {
       "cuando": "1 ene",
