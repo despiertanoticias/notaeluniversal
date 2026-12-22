@@ -1,45 +1,45 @@
 {
   "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
-  "temp": 13,
-  "mercados_nota": "Temperatura: lectura del SIMAT a las 05:00 h del 21 dic (vía Maya Comunicación). Dólar/peso: apertura del 21 dic (Dow Jones, vía Infobae). Dow Jones, S&P 500 y Nasdaq: cierre del 18 dic. Brent: 21 dic por la mañana (AP). Nikkei, Kospi y Taiex: cierre del 21 dic. S&P/BMV IPC: cierre del 18 dic (EFE). Oro: 21 dic por la mañana (Bolsamanía), con variación frente al dato anterior del sitio. Bitcoin: 21 dic, 00:00 GMT (euribor.com.es). Euro/peso: cierre del 8 dic.",
+  "temp": 20,
+  "mercados_nota": "Temperatura: reporte de la SGIRPC a las 17:06 h del 21 dic (vía Maya Comunicación). Dólar/peso: cierre del 21 dic según Banxico (Expansión). Dow Jones, S&P 500, Nasdaq y Brent: cierre del 21 dic (AP vía Infobae). S&P/BMV IPC: calculado con la variación de -0.27 % del 21 dic (Expansión) sobre el cierre anterior. Nikkei, Kospi y Taiex: cierre del 21 dic. Oro y bitcoin: cierre diario del 21 dic (FXNX). Euro/peso: calculado con el EUR/USD del 21 dic (1.0696, FXNX) y el cierre del peso.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "20.01",
-      "cambio": "-0.53%",
+      "valor": "19.93",
+      "cambio": "-1.00%",
       "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "49,575",
-      "cambio": "+1.23%",
+      "valor": "49,800",
+      "cambio": "+0.45%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,301",
-      "cambio": "+1.46%",
+      "valor": "7,349",
+      "cambio": "+0.66%",
       "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,888",
-      "cambio": "+1.92%",
+      "valor": "25,017",
+      "cambio": "+0.52%",
       "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.75 USD",
-      "cambio": "-0.30%",
-      "nivel": "baja"
+      "valor": "90.61 USD",
+      "cambio": "+0.70%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "69,837",
-      "cambio": "+2.40%",
-      "nivel": "sube"
+      "valor": "69,648",
+      "cambio": "-0.27%",
+      "nivel": "baja"
     },
     {
       "nombre": "Nikkei 225",
@@ -61,31 +61,31 @@
     },
     {
       "nombre": "Euro / peso",
-      "valor": "21.59",
-      "cambio": "+0.23%",
-      "nivel": "sube"
+      "valor": "21.32",
+      "cambio": "-1.25%",
+      "nivel": "baja"
     },
     {
       "nombre": "Oro",
-      "valor": "3,663 USD",
-      "cambio": "-0.16%",
+      "valor": "3,618 USD",
+      "cambio": "-1.08%",
       "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "46,442 USD",
-      "cambio": "-1.22%",
+      "valor": "44,692 USD",
+      "cambio": "-4.01%",
       "nivel": "baja"
     }
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "El Consejo de Seguridad busca acordar un líder interino de la ONU; nuevo intento del vuelo 16 de Starship desde Texas (ventana desde las 15:00 h)"
+      "cuando": "22 dic",
+      "texto": "SpaceX intenta atrapar la nave Starship en la torre; veredicto del juicio por la muerte de Maradona; Trump recibe a Gadi Eisenkot en Florida; cumbre de la Unión Económica Euroasiática en San Petersburgo"
     },
     {
       "cuando": "22 dic",
-      "texto": "Veredicto del juicio por la muerte de Maradona; Trump recibe a Gadi Eisenkot en Florida; mensaje de Milei en cadena nacional; vuelta de la final América-Rayadas de la Liga MX Femenil"
+      "texto": "Diputados de Argentina vota el Presupuesto 2027 (15:00) y Milei habla en cadena nacional (20:30); Irán cierra sus oficinas públicas para ahorrar gas"
     },
     {
       "cuando": "23 dic",
@@ -94,6 +94,10 @@
     {
       "cuando": "24-25 dic",
       "texto": "Primera de las tres treguas navideñas de dos días entre Rusia y Ucrania (siguen 31 dic-1 ene y 6-7 ene)"
+    },
+    {
+      "cuando": "1 ene",
+      "texto": "Catherine Pollard asumiría como secretaria general interina de la ONU, si la Asamblea General aprueba la propuesta"
     }
   ]
 }
