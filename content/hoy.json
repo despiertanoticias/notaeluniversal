@@ -1,45 +1,45 @@
 {
   "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
-  "temp": 20,
-  "mercados_nota": "Temperatura: último reporte disponible, de la SGIRPC a las 17:06 h del 21 dic (vía Maya Comunicación). Dólar/peso: apertura del 22 dic según Dow Jones (Infobae). Dow Jones, S&P 500, Nasdaq y Brent: cierre del 21 dic (AP vía Infobae). S&P/BMV IPC: calculado con la variación de -0.27 % del 21 dic (Expansión). Nikkei y Kospi: cierre del 22 dic (Bolsamanía). Taiex: cierre del 21 dic. Oro y bitcoin: cierre diario del 21 dic (FXNX). Euro/peso: calculado con el EUR/USD del 21 dic (1.0696, FXNX) y el cierre del peso del 21 dic.",
+  "temp": 23,
+  "mercados_nota": "Temperatura: SIMAT, corte de las 17:00 h del 22 dic (vía Maya Comunicación). Dólar/peso: cierre del 22 dic según Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq (Nasdaq 100): cierre del 22 dic (Estrategias de Inversión). Brent: cotización de media jornada del 22 dic (Herqles). S&P/BMV IPC: cierre del 22 dic (EFE vía Infobae). Oro y bitcoin: 22 dic (Estrategias de Inversión). Euro/peso: calculado con el EUR/USD de 1.0696 y el cierre del peso del 22 dic. Nikkei, Kospi y Taiex: último cierre disponible.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.98",
-      "cambio": "+0.13%",
-      "nivel": "sube"
+      "valor": "19.95",
+      "cambio": "-0.06%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "49,800",
-      "cambio": "+0.45%",
-      "nivel": "sube"
+      "valor": "49,781",
+      "cambio": "-0.04%",
+      "nivel": "baja"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,349",
-      "cambio": "+0.66%",
-      "nivel": "sube"
+      "valor": "7,318",
+      "cambio": "-0.42%",
+      "nivel": "baja"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "25,017",
-      "cambio": "+0.52%",
-      "nivel": "sube"
+      "valor": "24,745",
+      "cambio": "-1.08%",
+      "nivel": "baja"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "90.61 USD",
-      "cambio": "+0.70%",
+      "valor": "93.30 USD",
+      "cambio": "+3.10%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "69,648",
-      "cambio": "-0.27%",
-      "nivel": "baja"
+      "valor": "70,671",
+      "cambio": "+1.47%",
+      "nivel": "sube"
     },
     {
       "nombre": "Nikkei 225",
@@ -61,39 +61,39 @@
     },
     {
       "nombre": "Euro / peso",
-      "valor": "21.32",
-      "cambio": "-1.25%",
-      "nivel": "baja"
+      "valor": "21.34",
+      "cambio": "+0.09%",
+      "nivel": "sube"
     },
     {
       "nombre": "Oro",
-      "valor": "3,618 USD",
-      "cambio": "-1.08%",
+      "valor": "3,616 USD",
+      "cambio": "-0.53%",
       "nivel": "baja"
     },
     {
       "nombre": "Bitcoin",
-      "valor": "44,692 USD",
-      "cambio": "-4.01%",
-      "nivel": "baja"
+      "valor": "47,307 USD",
+      "cambio": "+5.31%",
+      "nivel": "sube"
     }
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Gadi Eisenkot se reúne con Trump en Mar-a-Lago; veredicto del juicio por la muerte de Maradona en San Isidro; la Asamblea General de la ONU debate el nombramiento interino de Catherine Pollard"
-    },
-    {
-      "cuando": "Hoy",
-      "texto": "Cumbre de la Unión Económica Euroasiática; Diputados de Argentina vota el Presupuesto 2027 y Milei habla en cadena nacional; SpaceX intenta atrapar la nave Starship en la torre"
+      "cuando": "23 dic",
+      "texto": "Se constituyen las nuevas Cortes en España y se vota a Cayetana Álvarez de Toledo para presidir el Congreso; EE.UU. publica el dato final del PIB del tercer trimestre"
     },
     {
       "cuando": "23 dic",
-      "texto": "Se constituyen las nuevas Cortes en España; EE.UU. publica el dato final del PIB del tercer trimestre"
+      "texto": "El CEO mundial de Anglo American, Duncan Wanblad, declara como imputado ante la Fiscalía chilena por los derrames de Los Bronces"
     },
     {
       "cuando": "24-25 dic",
       "texto": "Primera tregua navideña de dos días entre Rusia y Ucrania; el 25 se estrena la serie de «Harry Potter» en HBO Max; Sheikh Hasina anuncia su regreso a Bangladés entre el 25 y el 27"
+    },
+    {
+      "cuando": "31 dic",
+      "texto": "Termina el mandato de la FINUL en el sur de Líbano y António Guterres deja la Secretaría General de la ONU"
     },
     {
       "cuando": "1 ene",
