@@ -1,15 +1,15 @@
 {
-  "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Miércoles 23 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "ciudad": "CDMX",
-  "temp": 23,
-  "mercados_nota": "Temperatura: SIMAT, corte de las 17:00 h del 22 dic (vía Maya Comunicación). Dólar/peso: cierre del 22 dic según Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq (Nasdaq 100): cierre del 22 dic (Estrategias de Inversión). Brent: cotización de media jornada del 22 dic (Herqles). S&P/BMV IPC: cierre del 22 dic (EFE vía Infobae). Oro y bitcoin: 22 dic (Estrategias de Inversión). Euro/peso: calculado con el EUR/USD de 1.0696 y el cierre del peso del 22 dic. Nikkei, Kospi y Taiex: último cierre disponible.",
+  "temp": 10,
+  "mercados_nota": "Temperatura: mínima prevista por el SMN para la capital el 23 dic (10 a 12 °C, vía Enfoque Noticias). Dólar/peso: apertura del 23 dic según Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq (Nasdaq 100): cierre del 22 dic (Estrategias de Inversión). Brent: cotización temprana del 23 dic (The Officer). Nikkei, Kospi y Hang Seng: sesión del 23 dic (FinScans). S&P/BMV IPC: cierre del 22 dic (EFE vía Infobae). Oro y bitcoin: 22 dic (Estrategias de Inversión). Euro/peso: calculado con el EUR/USD de 1.0696 y el cierre del peso del 22 dic. Taiex: último cierre disponible.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.95",
-      "cambio": "-0.06%",
-      "nivel": "baja"
+      "valor": "20.00",
+      "cambio": "+0.18%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
@@ -31,8 +31,8 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "93.30 USD",
-      "cambio": "+3.10%",
+      "valor": "90.54 USD",
+      "cambio": "+0.58%",
       "nivel": "sube"
     },
     {
@@ -43,20 +43,26 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "61,014",
-      "cambio": "-0.69%",
+      "valor": "60,240",
+      "cambio": "-1.30%",
       "nivel": "baja"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,173",
-      "cambio": "-2.21%",
-      "nivel": "baja"
+      "valor": "5,200",
+      "cambio": "+0.50%",
+      "nivel": "sube"
     },
     {
       "nombre": "Taiex (Taiwán)",
       "valor": "39,521",
       "cambio": "+2.82%",
+      "nivel": "sube"
+    },
+    {
+      "nombre": "Hang Seng",
+      "valor": "22,690",
+      "cambio": "+2.08%",
       "nivel": "sube"
     },
     {
@@ -80,24 +86,24 @@
   ],
   "agenda": [
     {
-      "cuando": "23 dic",
-      "texto": "Se constituyen las nuevas Cortes en España y se vota a Cayetana Álvarez de Toledo para presidir el Congreso; EE.UU. publica el dato final del PIB del tercer trimestre"
+      "cuando": "Hoy",
+      "texto": "Se constituyen las nuevas Cortes en España y se vota la presidencia del Congreso; EE.UU. publica la revisión del PIB del tercer trimestre"
     },
     {
-      "cuando": "23 dic",
-      "texto": "El CEO mundial de Anglo American, Duncan Wanblad, declara como imputado ante la Fiscalía chilena por los derrames de Los Bronces"
+      "cuando": "24 dic",
+      "texto": "Empieza a las 00:01 (hora de Moscú) la primera de tres treguas de tres días entre Rusia y Ucrania; Vicente Sotto jura como vicepresidente de Filipinas"
     },
     {
-      "cuando": "24-25 dic",
-      "texto": "Primera tregua navideña de dos días entre Rusia y Ucrania; el 25 se estrena la serie de «Harry Potter» en HBO Max; Sheikh Hasina anuncia su regreso a Bangladés entre el 25 y el 27"
+      "cuando": "25-27 dic",
+      "texto": "Estreno de la serie de «Harry Potter» en HBO Max el 25; Sheikh Hasina anuncia su regreso a Bangladés; el 27 hay elecciones presidenciales en Serbia"
     },
     {
       "cuando": "31 dic",
       "texto": "Termina el mandato de la FINUL en el sur de Líbano y António Guterres deja la Secretaría General de la ONU"
     },
     {
-      "cuando": "1 ene",
-      "texto": "Catherine Pollard asumiría como secretaria general interina de la ONU, si la Asamblea General aprueba la propuesta"
+      "cuando": "6-8 ene",
+      "texto": "Tercera tregua entre Rusia y Ucrania, por la Navidad ortodoxa"
     }
   ]
 }
