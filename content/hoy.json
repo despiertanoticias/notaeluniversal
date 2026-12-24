@@ -1,44 +1,44 @@
 {
   "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
   "temp": 10,
-  "mercados_nota": "Temperatura: mínima prevista por el SMN para la capital el 23 dic (10 a 12 °C, vía Enfoque Noticias). Dólar/peso: apertura del 23 dic según Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq (Nasdaq 100): cierre del 22 dic (Estrategias de Inversión). Brent: cotización temprana del 23 dic (The Officer). Nikkei, Kospi y Hang Seng: sesión del 23 dic (FinScans). S&P/BMV IPC: cierre del 22 dic (EFE vía Infobae). Oro y bitcoin: 22 dic (Estrategias de Inversión). Euro/peso: calculado con el EUR/USD de 1.0696 y el cierre del peso del 22 dic. Taiex: último cierre disponible.",
+  "mercados_nota": "Temperatura: mínima prevista por el SMN para la capital el 23 dic (5 a 11 °C, vía Ámbito). Dólar/peso: cierre del 23 dic según Banxico (EFE vía Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 23 dic (AP). Brent: cotización de las 13:05 GMT del 23 dic (Admiral Markets). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Bitcoin: 23 dic, 7:00 ET (Fortune). Nikkei, Kospi y Hang Seng: sesión del 23 dic (FinScans). Oro: 22 dic (Estrategias de Inversión). Euro/peso: calculado con el EUR/USD de 1.0696 y el cierre del peso del 22 dic. Taiex: último cierre disponible.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "20.00",
-      "cambio": "+0.18%",
-      "nivel": "sube"
+      "valor": "19.88",
+      "cambio": "-0.35%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "49,781",
-      "cambio": "-0.04%",
-      "nivel": "baja"
-    },
-    {
-      "nombre": "S&P 500",
-      "valor": "7,318",
-      "cambio": "-0.42%",
-      "nivel": "baja"
-    },
-    {
-      "nombre": "Nasdaq",
-      "valor": "24,745",
-      "cambio": "-1.08%",
-      "nivel": "baja"
-    },
-    {
-      "nombre": "Petróleo Brent",
-      "valor": "90.54 USD",
-      "cambio": "+0.58%",
+      "valor": "50,106",
+      "cambio": "+0.65%",
       "nivel": "sube"
     },
     {
+      "nombre": "S&P 500",
+      "valor": "7,378",
+      "cambio": "+0.82%",
+      "nivel": "sube"
+    },
+    {
+      "nombre": "Nasdaq",
+      "valor": "25,029",
+      "cambio": "+1.14%",
+      "nivel": "sube"
+    },
+    {
+      "nombre": "Petróleo Brent",
+      "valor": "91.22 USD",
+      "cambio": "-2.90%",
+      "nivel": "baja"
+    },
+    {
       "nombre": "S&P/BMV IPC",
-      "valor": "70,671",
-      "cambio": "+1.47%",
+      "valor": "70,771",
+      "cambio": "+0.14%",
       "nivel": "sube"
     },
     {
@@ -79,31 +79,31 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "47,307 USD",
-      "cambio": "+5.31%",
+      "valor": "47,189 USD",
+      "cambio": "+4.06%",
       "nivel": "sube"
     }
   ],
   "agenda": [
     {
-      "cuando": "Hoy",
-      "texto": "Se constituyen las nuevas Cortes en España y se vota la presidencia del Congreso; EE.UU. publica la revisión del PIB del tercer trimestre"
-    },
-    {
-      "cuando": "24 dic",
-      "texto": "Empieza a las 00:01 (hora de Moscú) la primera de tres treguas de tres días entre Rusia y Ucrania; Vicente Sotto jura como vicepresidente de Filipinas"
+      "cuando": "24-25 dic",
+      "texto": "Primera tregua de 48 horas entre Rusia y Ucrania; Wall Street opera media jornada el 24 y cierra el 25; Vicente Sotto jura como vicepresidente de Filipinas"
     },
     {
       "cuando": "25-27 dic",
-      "texto": "Estreno de la serie de «Harry Potter» en HBO Max el 25; Sheikh Hasina anuncia su regreso a Bangladés; el 27 hay elecciones presidenciales en Serbia"
+      "texto": "Estreno de la serie de «Harry Potter» en HBO Max el 25; el sábado 26 zarpa de Miami el buque hospital USNS Comfort; el 27 hay elecciones presidenciales en Serbia"
     },
     {
-      "cuando": "31 dic",
-      "texto": "Termina el mandato de la FINUL en el sur de Líbano y António Guterres deja la Secretaría General de la ONU"
+      "cuando": "31 dic-1 ene",
+      "texto": "Segunda tregua entre Rusia y Ucrania; termina el mandato de la FINUL en Líbano y António Guterres deja la Secretaría General de la ONU"
     },
     {
-      "cuando": "6-8 ene",
+      "cuando": "6-7 ene",
       "texto": "Tercera tregua entre Rusia y Ucrania, por la Navidad ortodoxa"
+    },
+    {
+      "cuando": "27 ene",
+      "texto": "Decisión de tasas de la Reserva Federal de EE.UU."
     }
   ]
 }

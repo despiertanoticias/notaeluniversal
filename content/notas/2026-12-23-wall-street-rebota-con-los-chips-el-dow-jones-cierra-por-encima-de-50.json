@@ -1,0 +1,22 @@
+{
+  "titulo": "Wall Street rebota con los chips: el Dow Jones cierra por encima de 50,000 puntos",
+  "seccion": "economia",
+  "fecha": "2026-12-23T18:42",
+  "resumen": "El Dow Jones subió 0.65 % a 50,106.46 puntos, el S&P 500 ganó 0.82 % a 7,378.44 y el Nasdaq avanzó 1.14 % a 25,028.96. Nvidia repuntó 4.36 % y Anthropic casi 11 %. El jueves 24 la bolsa abre media jornada y el viernes 25 permanece cerrada.",
+  "cuerpo": "",
+  "imagen_tema": "wallstreet",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "AP / ABC News",
+      "enlace": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+    },
+    {
+      "medio": "El Tiempo Latino",
+      "enlace": "https://eltiempolatino.com/2026/12/23/mercados/s-p-500-gana-0-8-y-dow-jones-supera-los-50-000-puntos-325-mientras-nasdaq-repunta-1-1-con-el-rebote-de-los-chips/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
