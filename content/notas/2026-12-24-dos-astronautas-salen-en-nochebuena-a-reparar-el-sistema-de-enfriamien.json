@@ -1,0 +1,22 @@
+{
+  "titulo": "Dos astronautas salen en Nochebuena a reparar el sistema de enfriamiento de la Estación Espacial",
+  "seccion": "ciencia",
+  "fecha": "2026-12-24T06:46",
+  "resumen": "El estadounidense Anil Menon y el canadiense Joshua Kutryk realizan este jueves la primera de al menos dos caminatas espaciales para sustituir una bomba de amoniaco del circuito de enfriamiento B, que falló el lunes. La NASA prevé una segunda salida el 26 de diciembre y, si hace falta, una tercera el 29. Mientras el circuito siga fuera de servicio, parte del equipo no esencial de los módulos Harmony, Columbus y Kibo permanece apagado; la agencia dijo que la tripulación no corre peligro.",
+  "cuerpo": "",
+  "imagen_tema": "espacio",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Spaceflight Now",
+      "enlace": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+    },
+    {
+      "medio": "EFE vía Infobae",
+      "enlace": "https://www.infobae.com/america/agencias/2026/12/24/jueves-24-de-diciembre-de-2026-0800-gmt/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción La Nota Universal"
+}

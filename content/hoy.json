@@ -1,15 +1,15 @@
 {
-  "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Jueves 24 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "ciudad": "CDMX",
-  "temp": 10,
-  "mercados_nota": "Temperatura: mínima prevista por el SMN para la capital el 23 dic (5 a 11 °C, vía Ámbito). Dólar/peso: cierre del 23 dic según Banxico (EFE vía Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 23 dic (AP). Brent: cotización de las 13:05 GMT del 23 dic (Admiral Markets). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Bitcoin: 23 dic, 7:00 ET (Fortune). Nikkei, Kospi y Hang Seng: sesión del 23 dic (FinScans). Oro: 22 dic (Estrategias de Inversión). Euro/peso: calculado con el EUR/USD de 1.0696 y el cierre del peso del 22 dic. Taiex: último cierre disponible.",
+  "temp": 9,
+  "mercados_nota": "Temperatura: mínima prevista por el SMN para la capital el 24 dic (9 a 25 °C, vía TV Azteca). Dólar/peso: apertura del 24 dic, promedio de Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 23 dic (AP). Brent: 24 dic, mañana en Asia (AP). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei, Kospi y Hang Seng: sesión del 24 dic (AP). Euro/peso: calculado con el EUR/USD de 1.0685 (AP) y la apertura del peso del 24 dic. Bitcoin: 23 dic, 7:00 ET (Fortune). Oro: 22 dic (Estrategias de Inversión). Taiex: último cierre disponible.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.88",
-      "cambio": "-0.35%",
-      "nivel": "baja"
+      "valor": "19.97",
+      "cambio": "+0.30%",
+      "nivel": "sube"
     },
     {
       "nombre": "Dow Jones",
@@ -31,8 +31,8 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "91.22 USD",
-      "cambio": "-2.90%",
+      "valor": "87.81 USD",
+      "cambio": "-0.70%",
       "nivel": "baja"
     },
     {
@@ -43,14 +43,14 @@
     },
     {
       "nombre": "Nikkei 225",
-      "valor": "60,240",
-      "cambio": "-1.30%",
-      "nivel": "baja"
+      "valor": "60,615",
+      "cambio": "+0.70%",
+      "nivel": "sube"
     },
     {
       "nombre": "Kospi",
-      "valor": "5,200",
-      "cambio": "+0.50%",
+      "valor": "5,246",
+      "cambio": "+0.40%",
       "nivel": "sube"
     },
     {
@@ -61,15 +61,15 @@
     },
     {
       "nombre": "Hang Seng",
-      "valor": "22,690",
-      "cambio": "+2.08%",
+      "valor": "22,697",
+      "cambio": "+0.50%",
       "nivel": "sube"
     },
     {
       "nombre": "Euro / peso",
       "valor": "21.34",
-      "cambio": "+0.09%",
-      "nivel": "sube"
+      "cambio": "0.00%",
+      "nivel": "igual"
     },
     {
       "nombre": "Oro",
@@ -86,20 +86,20 @@
   ],
   "agenda": [
     {
-      "cuando": "24-25 dic",
-      "texto": "Primera tregua de 48 horas entre Rusia y Ucrania; Wall Street opera media jornada el 24 y cierra el 25; Vicente Sotto jura como vicepresidente de Filipinas"
+      "cuando": "Hoy",
+      "texto": "Primer día de la tregua de 48 horas entre Rusia y Ucrania; caminata espacial en la EEI; misas de Nochebuena en el Vaticano y Belén; Wall Street opera media jornada"
     },
     {
       "cuando": "25-27 dic",
-      "texto": "Estreno de la serie de «Harry Potter» en HBO Max el 25; el sábado 26 zarpa de Miami el buque hospital USNS Comfort; el 27 hay elecciones presidenciales en Serbia"
+      "texto": "Wall Street cierra el 25 y se estrena la serie de «Harry Potter» en HBO Max; el 26, segunda caminata espacial en la EEI; el 27, elecciones presidenciales en Serbia"
     },
     {
       "cuando": "31 dic-1 ene",
       "texto": "Segunda tregua entre Rusia y Ucrania; termina el mandato de la FINUL en Líbano y António Guterres deja la Secretaría General de la ONU"
     },
     {
-      "cuando": "6-7 ene",
-      "texto": "Tercera tregua entre Rusia y Ucrania, por la Navidad ortodoxa"
+      "cuando": "5-7 ene",
+      "texto": "Lula inicia su nuevo mandato en Brasil el 5; tercera tregua entre Rusia y Ucrania por la Navidad ortodoxa"
     },
     {
       "cuando": "27 ene",
