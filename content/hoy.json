@@ -1,39 +1,39 @@
 {
   "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:45 h",
   "ciudad": "CDMX",
   "temp": 9,
-  "mercados_nota": "Temperatura: mínima prevista por el SMN para la capital el 24 dic (9 a 25 °C, vía TV Azteca). Dólar/peso: apertura del 24 dic, promedio de Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 23 dic (AP). Brent: 24 dic, mañana en Asia (AP). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei, Kospi y Hang Seng: sesión del 24 dic (AP). Euro/peso: calculado con el EUR/USD de 1.0685 (AP) y la apertura del peso del 24 dic. Bitcoin: 23 dic, 7:00 ET (Fortune). Oro: 22 dic (Estrategias de Inversión). Taiex: último cierre disponible.",
+  "mercados_nota": "Temperatura: mínima prevista por el SMN para la capital el 24 dic (vía TV Azteca). Dólar/peso: cierre del 24 dic, datos de Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 24 dic, sesión recortada (El Tiempo Latino). Brent: cierre del 24 dic en Londres, contrato de febrero (EFE vía Infobae). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei, Kospi y Hang Seng: sesión del 24 dic (AP). Euro/peso: calculado con el EUR/USD de 1.0685 (AP) y la apertura del peso del 24 dic. Bitcoin: 23 dic, 7:00 ET (Fortune). Oro: 22 dic (Estrategias de Inversión). Taiex: último cierre disponible.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.97",
-      "cambio": "+0.30%",
-      "nivel": "sube"
+      "valor": "19.84",
+      "cambio": "-0.35%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
-      "valor": "50,106",
-      "cambio": "+0.65%",
+      "valor": "50,539",
+      "cambio": "+0.86%",
       "nivel": "sube"
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,378",
-      "cambio": "+0.82%",
+      "valor": "7,431",
+      "cambio": "+0.71%",
       "nivel": "sube"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "25,029",
-      "cambio": "+1.14%",
+      "valor": "25,187",
+      "cambio": "+0.63%",
       "nivel": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "87.81 USD",
-      "cambio": "-0.70%",
-      "nivel": "baja"
+      "valor": "90.80 USD",
+      "cambio": "+0.17%",
+      "nivel": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
@@ -87,11 +87,11 @@
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Primer día de la tregua de 48 horas entre Rusia y Ucrania; caminata espacial en la EEI; misas de Nochebuena en el Vaticano y Belén; Wall Street opera media jornada"
+      "texto": "Misa del Gallo de León XIV en el Vaticano; mensaje navideño de Lula en Brasil; sigue la tregua de 48 horas entre Rusia y Ucrania"
     },
     {
       "cuando": "25-27 dic",
-      "texto": "Wall Street cierra el 25 y se estrena la serie de «Harry Potter» en HBO Max; el 26, segunda caminata espacial en la EEI; el 27, elecciones presidenciales en Serbia"
+      "texto": "Bendición Urbi et Orbi y cierre de Wall Street el 25; estreno de la serie de «Harry Potter» en HBO Max; posible regreso de Sheikh Hasina a Bangladés entre el 25 y el 27; elecciones presidenciales en Serbia el 27"
     },
     {
       "cuando": "31 dic-1 ene",
