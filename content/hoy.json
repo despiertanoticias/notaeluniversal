@@ -1,15 +1,15 @@
 {
   "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:50 h",
   "ciudad": "CDMX",
-  "temp": 10,
-  "mercados_nota": "Temperatura: mínima prevista para la CDMX el 25 dic (9 a 11 °C, SMN vía N+). Dólar/peso: apertura del 25 dic, datos de Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 24 dic, sesión recortada; Wall Street, Europa y el petróleo no operan el 25 dic y reabren el 28. Brent: cierre del 24 dic en Londres (EFE vía Infobae). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei: cierre del 25 dic (Ad-hoc News). Kospi y Hang Seng: sesión del 24 dic (AP), cerrados el 25. Bitcoin: primeras horas del 25 dic (The Crypto Basic); variación calculada contra el dato del 23 dic. Euro/peso: calculado con el EUR/USD de 1.0685 (AP). Oro: 22 dic. Taiex: último cierre disponible.",
+  "temp": 20,
+  "mercados_nota": "Temperatura: promedio de la CDMX al corte de las 17:00 h del 25 dic (SMN/Conagua vía Maya Comunicación). Dólar/peso: cierre del 25 dic, datos de Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 24 dic, sesión recortada; Wall Street, Europa y el petróleo no operan el 25 dic y reabren el 28. Brent: cierre del 24 dic en Londres (EFE vía Infobae). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei: cierre del 25 dic (Ad-hoc News). Kospi y Hang Seng: sesión del 24 dic (AP), cerrados el 25. Bitcoin: 11:26 UTC del 25 dic, variación de 24 horas (The Crypto Times). Euro/peso: calculado con el EUR/USD de 1.0685 (AP). Oro: 22 dic. Taiex: último cierre disponible.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
-      "valor": "19.85",
-      "cambio": "0.00%",
-      "nivel": "igual"
+      "valor": "19.84",
+      "cambio": "-0.02%",
+      "nivel": "baja"
     },
     {
       "nombre": "Dow Jones",
@@ -79,18 +79,18 @@
     },
     {
       "nombre": "Bitcoin",
-      "valor": "49,300 USD",
-      "cambio": "+4.47%",
+      "valor": "50,342 USD",
+      "cambio": "+4.50%",
       "nivel": "sube"
     }
   ],
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Último día de la tregua navideña entre Rusia y Ucrania; mensaje de Navidad del rey Carlos III (15:00 GMT); cinco partidos de Navidad en la NBA"
+      "texto": "Vence de noche la tregua navideña de 48 horas entre Rusia y Ucrania; siguen los partidos de Navidad de la NBA"
     },
     {
-      "cuando": "25-27 dic",
+      "cuando": "26-27 dic",
       "texto": "Posible regreso de Sheikh Hasina a Bangladés; elecciones presidenciales en Serbia el 27"
     },
     {
