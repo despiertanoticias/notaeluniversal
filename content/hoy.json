@@ -1,9 +1,9 @@
 {
-  "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Sábado 26 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "ciudad": "CDMX",
-  "temp": 20,
-  "mercados_nota": "Temperatura: promedio de la CDMX al corte de las 17:00 h del 25 dic (SMN/Conagua vía Maya Comunicación). Dólar/peso: cierre del 25 dic, datos de Dow Jones (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 24 dic, sesión recortada; Wall Street, Europa y el petróleo no operan el 25 dic y reabren el 28. Brent: cierre del 24 dic en Londres (EFE vía Infobae). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei: cierre del 25 dic (Ad-hoc News). Kospi y Hang Seng: sesión del 24 dic (AP), cerrados el 25. Bitcoin: 11:26 UTC del 25 dic, variación de 24 horas (The Crypto Times). Euro/peso: calculado con el EUR/USD de 1.0685 (AP). Oro: 22 dic. Taiex: último cierre disponible.",
+  "temp": 8,
+  "mercados_nota": "Temperatura: mínima pronosticada de 6 a 8 °C para la CDMX el 26 dic (SMN vía Proceso). Mercados sin cambios: Wall Street, Europa y el petróleo no operan el 25 dic ni el fin de semana y reabren el 28. Dólar/peso: cierre del 25 dic (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 24 dic, sesión recortada. Brent: cierre del 24 dic en Londres (EFE vía Infobae). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei: cierre del 25 dic (Ad-hoc News). Kospi y Hang Seng: sesión del 24 dic (AP). Bitcoin: 11:26 UTC del 25 dic (The Crypto Times). Euro/peso: calculado con el EUR/USD de 1.0685 (AP). Oro: 22 dic. Taiex: último cierre disponible.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -87,11 +87,11 @@
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Vence de noche la tregua navideña de 48 horas entre Rusia y Ucrania; siguen los partidos de Navidad de la NBA"
+      "texto": "Cierre nacional de 48 horas de la Liga Awami en Bangladés; protesta de seguidores de Netanyahu en Tel Aviv; Boxing Day en la Premier League"
     },
     {
-      "cuando": "26-27 dic",
-      "texto": "Posible regreso de Sheikh Hasina a Bangladés; elecciones presidenciales en Serbia el 27"
+      "cuando": "27 dic",
+      "texto": "Segunda caminata espacial para cambiar la bomba de enfriamiento de la EEI"
     },
     {
       "cuando": "28 dic",

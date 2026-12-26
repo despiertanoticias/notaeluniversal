@@ -1,0 +1,18 @@
+{
+  "titulo": "La italiana Nexi confirma un ciberataque que expuso datos de 42,000 transacciones con tarjeta",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-26T06:41",
+  "resumen": "La empresa de pagos detectó el 10 de diciembre un acceso no autorizado a uno de sus sistemas; se robaron datos de tarjetas y, en pocos casos, códigos CVV. Asegura que los datos no bastan para pagar por la autenticación reforzada y que avisó a los clientes afectados. En España, Redsys reportó un ataque a unas 500,000 tarjetas.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "EFE vía Unitel",
+      "enlace": "https://unitel.bo/noticias/agencias/red-italiana-de-pagos-digitales-nexi-confirma-un-ataque-a-42000-transacciones-con-tarjeta-MD25737029"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
