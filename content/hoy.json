@@ -1,9 +1,9 @@
 {
   "fecha": "Sábado 26 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:30 h",
   "ciudad": "CDMX",
   "temp": 8,
-  "mercados_nota": "Temperatura: mínima pronosticada de 6 a 8 °C para la CDMX el 26 dic (SMN vía Proceso). Mercados sin cambios: Wall Street, Europa y el petróleo no operan el 25 dic ni el fin de semana y reabren el 28. Dólar/peso: cierre del 25 dic (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 24 dic, sesión recortada. Brent: cierre del 24 dic en Londres (EFE vía Infobae). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei: cierre del 25 dic (Ad-hoc News). Kospi y Hang Seng: sesión del 24 dic (AP). Bitcoin: 11:26 UTC del 25 dic (The Crypto Times). Euro/peso: calculado con el EUR/USD de 1.0685 (AP). Oro: 22 dic. Taiex: último cierre disponible.",
+  "mercados_nota": "Temperatura: sin lectura actual disponible; se conserva el dato anterior (SMN vía UnoTV pronosticó para el 26 dic una mínima de 6 a 8 °C y una máxima de 21 a 23 °C en el Valle de México). Mercados sin cambios: Wall Street, Europa y el petróleo no operan el fin de semana y reabren el 28. Dólar/peso: cierre del 25 dic (Infobae). Dow Jones, S&P 500 y Nasdaq Composite: cierre del 24 dic, sesión recortada. Brent: cierre del 24 dic en Londres (EFE vía Infobae). S&P/BMV IPC: cierre del 23 dic (EFE vía Infobae). Nikkei: cierre del 25 dic (Ad-hoc News). Kospi y Hang Seng: sesión del 24 dic (AP). Bitcoin: 11:26 UTC del 25 dic (The Crypto Times). Euro/peso: calculado con el EUR/USD de 1.0685 (AP). Oro: 22 dic. Taiex: último cierre disponible.",
   "mercados": [
     {
       "nombre": "Dólar / peso",
@@ -87,23 +87,23 @@
   "agenda": [
     {
       "cuando": "Hoy",
-      "texto": "Cierre nacional de 48 horas de la Liga Awami en Bangladés; protesta de seguidores de Netanyahu en Tel Aviv; Boxing Day en la Premier League"
+      "texto": "Sigue el cierre nacional de 48 horas de la Liga Awami en Bangladés; protesta de seguidores de Netanyahu en Tel Aviv"
     },
     {
       "cuando": "27 dic",
-      "texto": "Segunda caminata espacial para cambiar la bomba de enfriamiento de la EEI"
+      "texto": "Segunda caminata espacial para cambiar la bomba de enfriamiento de la EEI; Min Aung Hlaing asiste a la cumbre Mekong-Lancang en Guilin, China"
     },
     {
       "cuando": "28 dic",
-      "texto": "Reabren Wall Street y los mercados europeos; Sheinbaum retoma la conferencia matutina"
+      "texto": "Sheikh Hasina intentaría regresar a Bangladés por Petrapole-Benapole; reabren Wall Street y Europa; Sheinbaum retoma la mañanera"
     },
     {
       "cuando": "31 dic-1 ene",
-      "texto": "Segunda tregua entre Rusia y Ucrania; termina el mandato de la FINUL en Líbano y António Guterres deja la Secretaría General de la ONU"
+      "texto": "Segunda tregua entre Rusia y Ucrania; Lula completaría su gabinete; termina el mandato de António Guterres en la ONU"
     },
     {
-      "cuando": "5-7 ene",
-      "texto": "Lula inicia su nuevo mandato en Brasil el 5; tercera tregua entre Rusia y Ucrania por la Navidad ortodoxa"
+      "cuando": "5 ene",
+      "texto": "Lula inicia su cuarto mandato en Brasil"
     }
   ]
 }

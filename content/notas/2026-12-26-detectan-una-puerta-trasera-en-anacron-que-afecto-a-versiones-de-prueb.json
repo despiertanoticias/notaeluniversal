@@ -1,0 +1,18 @@
+{
+  "titulo": "Detectan una puerta trasera en Anacron que afectó a versiones de prueba de Debian, Ubuntu 26.10 y Kali",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-26T18:44",
+  "resumen": "El investigador Charlie Schaezlein reveló el 24 de diciembre que el programador de tareas Anacron, en sus paquetes de Debian 2.3-46 a 2.3-53, incluía código que podía permitir ejecutar órdenes con privilegios de administrador. Debian publicó la versión corregida 2.3-53.1 ese mismo día y Ubuntu y Kali distribuyeron arreglos el 25. Debian 13 (Trixie), la versión estable, no está afectada.",
+  "cuerpo": "",
+  "imagen_tema": "tech2",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "RuntimeWire",
+      "enlace": "https://runtimewire.com/article/debian-ships-anacron-backdoor-fix-for-sid"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción La Nota Universal"
+}
